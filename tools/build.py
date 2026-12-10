@@ -1,4 +1,4 @@
-import re, subprocess, json, sys
+import re, subprocess, json, sys, os
 from PIL import Image
 src, out = sys.argv[1], sys.argv[2]
 md = open(src, encoding='utf-8-sig').read()
@@ -36,6 +36,18 @@ a = html.find('id="glossaire"')
 if a > 0:
     html = html[:a] + re.sub(r'\((\d+\.\d+(?:[ ,;et]+\d+\.\d+)*)\)', gl, html[a:])
 html = html.replace('<img ', '<img loading="lazy" ')
+# dimensions des images, pour que la page ne bouge pas pendant leur chargement
+try:
+    from PIL import Image as _I
+    def _dims(m):
+        t=m.group(0); s=re.search(r'src="([^"]+)"',t)
+        if not s or 'width=' in t: return t
+        try: w,h=_I.open(os.path.join(os.path.dirname(os.path.abspath(out)),'..',s.group(1))).size
+        except Exception: return t
+        return t.replace('<img ',f'<img width="{w}" height="{h}" ',1)
+    html = re.sub(r'<img [^>]*>', _dims, html)
+except ImportError:
+    pass
 # typographie française : espaces fines insécables dans le texte (hors balises)
 def fr(t):
     t = re.sub(r'[ \u00a0]([;:!?»])', '\u202f\\1', t)
