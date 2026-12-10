@@ -271,7 +271,7 @@ html,.toc,.scroll,.art .tw{scrollbar-width:thin;scrollbar-color:#c3c9c7 transpar
 {
 const ET=[["La contrainte commune","Le cadre financier dans lequel s'inscrivent tous les autres choix."],
 ["Les forces de fond","Les tendances lentes qui façonnent la société et l'économie."],
-["Les chocs extérieurs","Les contraintes qui viennent du climat et du monde."],
+["Les défis extérieurs","Ce que le climat et l'état du monde imposent à la France, sur la durée."],
 ["Sécurité, cohésion et biens essentiels","Ce que les Français attendent au quotidien de l'action publique."],
 ["La capacité de décider","Les conditions pour tenir des choix dans la durée."],
 ["La synthèse","L'ensemble des notes mises en perspective."]];
@@ -376,7 +376,7 @@ const go=id=>`href="#finances-lire" data-go="${id}"`;
 /* ---- views ---- */
 function home(){
   return `<section class="band" style="padding-bottom:0"><div class="in">
-  <div class="intro"><div><h1>Comprendre les grands choix publics avant 2027</h1><p class="lede">Quatorze notes thématiques et une synthèse sur les enjeux qui appellent l'action de l'État en vue des élections de 2027. Chacune dresse un état des lieux rigoureux et non partisan et présente les options portées au débat.</p><p class="etx">Elles sont rangées en cinq étages, du cadre le plus contraignant aux conditions de l'action. D'abord la contrainte financière, qui fixe les marges de tous les autres choix ; puis les forces de fond qui évoluent lentement (démographie, immigration, travail, productivité, école) ; les chocs venus de l'extérieur (climat, défense et Europe) ; ce que les Français attendent au quotidien (sécurité, santé, pauvreté et inégalités, logement, services publics) ; enfin la capacité de décider et de tenir ces choix dans la durée. La synthèse relie les cinq étages et souligne les points où experts et opinion divergent.</p></div>
+  <div class="intro"><div><h1>Comprendre les grands choix publics avant 2027</h1><p class="lede">Quatorze notes thématiques et une synthèse sur les enjeux qui appellent l'action de l'État en vue des élections de 2027. Chacune dresse un état des lieux rigoureux et non partisan et présente les options portées au débat.</p><p class="etx">Elles sont rangées en cinq étages, du cadre le plus contraignant aux conditions de l'action. D'abord la contrainte financière, qui fixe les marges de tous les autres choix ; puis les forces de fond qui évoluent lentement (démographie, immigration, travail, productivité, école) ; les défis venus de l'extérieur, qui s'inscrivent dans la durée (climat, défense et Europe) ; ce que les Français attendent au quotidien (sécurité, santé, pauvreté et inégalités, logement, services publics) ; enfin la capacité de décider et de tenir ces choix dans la durée. La synthèse relie les cinq étages et souligne les points où experts et opinion divergent.</p></div>
   ${LIVE?`<form class="srch" id="sf" role="search"><label for="q" style="position:absolute;left:-9999px">Rechercher</label><input id="q" type="search" placeholder="Chercher dans les notes : niches fiscales, taux…"><button>Chercher</button></form>`:''}</div></div></section>
   <div class="grid" id="grid">${grid()}</div>
   ${LIVE?`<section class="band qa"><div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px 48px;align-items:start">
