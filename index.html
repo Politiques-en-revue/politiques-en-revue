@@ -352,7 +352,7 @@ html,.toc,.scroll,.art .tw{scrollbar-width:thin;scrollbar-color:#c3c9c7 transpar
 <main id="app"><p class="band">Chargement…</p></main>
 <footer class="band"><div class="in">
 <div><strong style="color:var(--ink)">Politiques en revue</strong><br>Des notes pour comprendre les choix publics avant 2027.</div>
-<div>Contact : <a href="mailto:politiques-en-revue@ik.me">politiques-en-revue@ik.me</a><br>Licence des contenus : à définir</div>
+<div>Contact : <a href="mailto:politiques-en-revue@ik.me">politiques-en-revue@ik.me</a><br>Contenus sous licence <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr" rel="license">CC BY-NC-ND 4.0</a></div>
 <div><a href="#archives">Toutes les versions</a><br><a href="#a-propos">Méthode et citation</a></div>
 </div></footer>
 <script>
@@ -458,7 +458,7 @@ function topo(){const W=1600,H=1000,cx=820,cy=520,P=[];let seed=7;const rnd=()=>
     P.push(`<path${e>=0?' class="e"':''} d="M${pts.join('L')}Z"/>`)}
   return `<svg class="tp-topo" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${P.join('')}</svg>`}
 const card=r=>`<a class="cv" href="#${r.id}">${cover(r)}</a>`;
-const subForm=id=>`<p class="note">L'abonnement par e-mail n'est pas encore ouvert. En attendant, vous pouvez écrire à <a href="mailto:politiques-en-revue@ik.me">politiques-en-revue@ik.me</a>.</p>`;
+const subForm=id=>`<p>Écrivez à <a href="mailto:politiques-en-revue@ik.me?subject=Pr%C3%A9venez-moi">politiques-en-revue@ik.me</a> avec pour objet « Prévenez-moi » : vous recevrez un court message à sa parution.</p>`;
 const sym={"+":["p","+"],"~":["u","↻"],"−":["m","−"]};
 const chg=l=>`<ul class="chg">${l.map(([k,t])=>`<li><b class="${sym[k][0]}">${sym[k][1]}</b><span>${esc(t)}</span></li>`).join('')}</ul>`;
 
@@ -501,7 +501,7 @@ function home(){
   </div></section>`:''}
   <section class="band"><div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px">
   <div><h2>Comment lire ces notes</h2><p>Chaque note s'ouvre sur une synthèse de quelques pages, puis monte progressivement en précision. Les titres énoncent la conclusion de chaque partie, chaque chiffre renvoie à sa source, et un glossaire définit les termes techniques.</p><p><a href="#a-propos">La méthode en détail</a></p></div>
-  <div><h2>Être prévenu</h2><p>Bientôt, un court message à la parution de chaque note ou nouvelle version, avec ce qui a changé.</p>${subForm('em1')}</div>
+  <div><h2>Être prévenu</h2><p>Pour recevoir un court message à la parution de chaque note ou nouvelle version, écrivez à <a href="mailto:politiques-en-revue@ik.me?subject=Pr%C3%A9venez-moi">politiques-en-revue@ik.me</a> avec pour objet « Prévenez-moi ». Votre adresse ne servira qu'à cela, et un mot suffit pour être retiré de la liste.</p></div>
   </div></section>`;
 }
 function grid(){
@@ -586,7 +586,7 @@ const about=()=>`<section class="band"><div class="in prose"><h1>À propos</h1><
 <h2>Les limites, et votre aide</h2><p>L'auteur ne peut pas contrôler lui-même chaque chiffre, et les notes n'ont pas d'autre relecteur que lui. Une erreur, un oubli, une source qui manque, un passage qui penche d'un côté ? Écrivez à <a href="mailto:politiques-en-revue@ik.me">politiques-en-revue@ik.me</a>. Vous pouvez aussi écrire simplement pour poser une question. Les corrections sont reprises dans la version suivante de la note et listées dans les archives.</p>
 <h2>Le choix des thèmes</h2><p>Les thèmes croisent les priorités des institutions publiques et internationales et celles exprimées par les Français dans les enquêtes d'opinion. Ils sont rangés en cinq étages, des comptes publics jusqu'à la façon dont on décide, et une note de synthèse les relie.</p>
 <h2>Des notes mises à jour</h2><p>Chaque note indique la date d'arrêt de ses données. Elle est actualisée quand de nouvelles données paraissent ou que la situation change. Les anciennes versions restent consultables dans les archives.</p>
-<h2>Citer une note</h2><p>Citez la version que vous avez lue, par exemple :</p><p class="cite">Politiques en revue, « Titre de la note », version 1, mois et année de publication.</p></div></section>`;
+<h2>Citer et reprendre une note</h2><p>Les notes sont publiées sous licence <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr" rel="license">Creative Commons CC BY-NC-ND 4.0</a> : vous pouvez les reproduire et les diffuser librement en citant la source, sans usage commercial ni modification. Citez la version que vous avez lue, par exemple :</p><p class="cite">Politiques en revue, « Titre de la note », version 1, mois et année de publication.</p></div></section>`;
 
 /* ---- routing and events ---- */
 let sq='',pend=null,last='';
