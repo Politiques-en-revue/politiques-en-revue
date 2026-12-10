@@ -113,6 +113,15 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-betwee
 .tocx:hover{color:var(--ink)}
 .tocb{display:none;position:fixed;left:max(1.5vw,10px);bottom:20px;z-index:4;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:0;box-shadow:0 6px 18px -8px rgba(0,0,0,.3);font:500 12px/1 var(--bf);letter-spacing:.14em;text-transform:uppercase;min-height:0;padding:10px 12px;gap:8px}
 .tocb:hover{background:#fff}
+.rbar{position:fixed;left:0;top:0;height:3px;width:0;background:var(--c,#2b5d63);z-index:8;pointer-events:none;transition:width .15s linear}
+.rleft{position:fixed;right:max(1.5vw,10px);bottom:20px;z-index:4;background:var(--bg);border:1px solid var(--rule);padding:8px 12px;font-size:13px;color:var(--mut);box-shadow:0 6px 18px -10px rgba(0,0,0,.3);transition:opacity .3s}
+.rleft[hidden]{display:none}
+.rmeta{font-size:15px;color:var(--mut);margin:6px 0 0}
+.resume{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;justify-content:space-between;border-left:2px solid var(--c);background:#fff;padding:12px 16px;margin:18px 0 6px;font-size:16px;text-align:left}
+.resume button{background:none;border:0;color:var(--sl);font-weight:600;min-height:0;padding:4px 0}
+.resume .rx{color:var(--mut);font-weight:400}
+.toc a.here::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--c);margin-left:7px;vertical-align:.1em}
+.toc .tleft{display:block;font-size:13px;color:var(--mut);margin-top:-4px}
 .rd.wide~.tocb,.rd.wide .tocb{display:inline-flex}
 .toc{position:sticky;top:90px;align-self:start;display:grid;gap:10px;font-size:15px}
 .toc ol{margin:0;padding-left:20px}
@@ -556,9 +565,39 @@ function fillRead(target){
     const hs=[...art.querySelectorAll('h2[id],h3[id]')];let t='<p class="crumb"><a href="#finances">‹ Fiche de la note</a></p><button class="tocx" data-toc="0">‹ Masquer le sommaire</button><strong>Sommaire</strong><ol style="list-style:none;padding:0">';
     hs.forEach(h=>{if(h.tagName==='H2'){t+=`<li><a href="#finances-lire" data-go="${h.id}">${h.id.startsWith('partie-')?`<span class="tpn">Partie ${h.id.slice(7)}</span>${esc(h.textContent.replace(/^Partie\s*\d+\.\s*/,''))}`:esc(h.textContent)}</a>`;const subs=[];let n=h.nextElementSibling;while(n&&n.tagName!=='H2'){if(n.tagName==='H3'&&n.id&&n.id.startsWith('section-'))subs.push(n);n=n.nextElementSibling}t+=subs.length?`<div class="tsub">${subs.map(s=>`<a href="#finances-lire" data-go="${s.id}">${esc(s.textContent.match(/^\d+\.\d+/)[0])} ${esc(s.textContent.replace(/^\d+\.\d+\s*/,'').slice(0,60))}${s.textContent.length>66?'…':''}</a>`).join('')}</div>`:'';t+='</li>'}});
     document.getElementById('toc').innerHTML=t+'</ol>';
-    if(target)jump(target);
+    readSetup(target);
   }).catch(()=>{const a=document.getElementById('art');if(a)a.innerHTML='<p>Impossible de charger la note.</p>'});
 }
+/* lecture : temps restant, barre de progression, repère de reprise (enregistré dans ce navigateur) */
+const POSK='per-pos-finances',WPM=230;
+let rWords=0,rT=0;
+const fmtMin=m=>{m=Math.max(1,Math.round(m));if(m<60)return m+' min';m=Math.round(m/5)*5;const h=Math.floor(m/60),r=m%60;return h+' h'+(r?' '+String(r).padStart(2,'0'):'')};
+const posGet=()=>{try{return JSON.parse(localStorage.getItem(POSK)||'null')}catch(e){return null}};
+const posSet=v=>{try{localStorage.setItem(POSK,JSON.stringify(v))}catch(e){}};
+function readFrac(){const a=document.getElementById('art');if(!a)return 0;const r=a.getBoundingClientRect(),tot=a.offsetHeight-innerHeight*.6;return Math.min(1,Math.max(0,(-r.top+innerHeight*.25)/Math.max(1,tot)))}
+function curHead(){const hs=[...document.querySelectorAll('#art h2[id],#art h3[id]')].filter(h=>h.offsetParent);let c=null;for(const h of hs){if(h.getBoundingClientRect().top<140)c=h;else break}return c}
+function headLabel(h){if(!h)return '';const t=h.textContent.trim();if(h.id.startsWith('partie-'))return 'Partie '+h.id.slice(7);return t.length>70?t.slice(0,68)+'…':t}
+function readTick(){if(location.hash!=='#finances-lire'||!rWords)return;const f=readFrac(),b=document.getElementById('rbar'),l=document.getElementById('rleft');
+  if(b)b.style.width=(f*100).toFixed(2)+'%';
+  if(l){const m=rWords/WPM*(1-f);l.hidden=f<.01||f>.995;l.textContent=f>.995?'':'Encore environ '+fmtMin(m)}
+  clearTimeout(rT);rT=setTimeout(()=>{const h=curHead();if(!h||f<.01)return;posSet({id:h.id,dy:Math.round(h.getBoundingClientRect().top),f:+f.toFixed(4),t:Date.now()});
+    document.querySelectorAll('.toc a.here').forEach(x=>x.classList.remove('here'));const top=h.tagName==='H3'?h:h;const ta=document.querySelector(`.toc a[data-go="${top.id}"]`);if(ta)ta.classList.add('here')},400)}
+function readSetup(target){const a=document.getElementById('art');if(!a)return;
+  rWords=(a.textContent.match(/[\p{L}\p{N}’'-]+/gu)||[]).length;
+  if(!document.getElementById('rbar')){const b=document.createElement('div');b.id='rbar';b.className='rbar';document.body.appendChild(b);const l=document.createElement('div');l.id='rleft';l.className='rleft';l.hidden=true;l.setAttribute('aria-live','off');document.body.appendChild(l)}
+  document.getElementById('rbar').style.setProperty('--c',getComputedStyle(document.querySelector('.rd')).getPropertyValue('--c'));
+  const h1=a.querySelector('h1');const meta=document.createElement('p');meta.className='rmeta';meta.textContent='Temps de lecture : environ '+fmtMin(rWords/WPM)+' pour la note entière, '+fmtMin(((document.getElementById('synthese')?.closest('details')?.textContent||'').split(/\s+/).length)/WPM)+' pour la synthèse.';h1.after(meta);
+  const P=posGet();
+  if(target){jump(target)}
+  else if(P&&P.f>.02&&P.f<.995&&document.getElementById(P.id)){
+    const box=document.createElement('div');box.className='resume';box.innerHTML=`<span>Votre lecture s'était arrêtée à « ${esc(headLabel(document.getElementById(P.id)))} », vers ${Math.round(P.f*100)} % de la note.</span><span><button data-resume>Reprendre la lecture ›</button> <button class="rx" data-forget>Repartir du début</button></span>`;meta.after(box);
+    box.addEventListener('click',e=>{if(e.target.closest('[data-resume]')){const el=document.getElementById(P.id);for(let q=el.closest('details');q;q=q.parentElement.closest('details'))q.open=true;scrollTo({top:scrollY+el.getBoundingClientRect().top-(P.dy||100),behavior:'auto'});box.remove()}
+      else if(e.target.closest('[data-forget]')){posSet(null);box.remove()}});
+    const ta=document.querySelector(`.toc a[data-go="${P.id}"]`);if(ta)ta.classList.add('here')}
+  readTick()}
+addEventListener('scroll',()=>{if(location.hash==='#finances-lire')readTick()},{passive:true});
+addEventListener('resize',()=>{if(location.hash==='#finances-lire')readTick()});
+addEventListener('hashchange',()=>{if(location.hash!=='#finances-lire'){rWords=0;document.getElementById('rbar')?.remove();document.getElementById('rleft')?.remove()}});
 function jump(id){const el=document.getElementById(id);if(!el)return;for(let p=el.closest('details');p;p=p.parentElement.closest('details'))p.open=true;el.scrollIntoView({block:'start'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}
 
 function searchView(){return `<section class="band"><div class="in"><h1>Rechercher dans les notes</h1>
