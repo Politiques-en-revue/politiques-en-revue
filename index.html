@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politiques en revue</title>
+<meta name="description" content="Quatorze rapports et une synthèse sur les enjeux qui appellent l'action de l'État en vue des élections de 2027 : un état des lieux rigoureux et non partisan, et les options portées au débat.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Source+Sans+3:wght@400;600&family=Archivo:wght@400;600;800;900&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* VOICE work: an institution's public publications library, calm and trustworthy
+   IDEA a shelf of printed policy reports, each with its own coloured cover and edition number
+   PICTURE the shelf of 13 covers on the home page; one large cover on each report page
+   COLOUR pure white ground in every theme, ink #161616, bright violet #7b2ff7 for fills, #6420d6 for link text, thin grey rules, 13 cover hues as bands
+   TYPE Source Sans 3 bold titles + Source Sans 3 text, sober institutional sans
+   LAYOUT laptop: title across top then full-width shelf; report page cover left, content right; phone: stacked */
+:root{color-scheme:light;--bg:#f7f5f1;--line:#1d1d1d;--hf:"Newsreader",Georgia,serif;--bf:"Source Sans 3",Arial,sans-serif;--ink:#161616;--mut:#5a5a5a;--rule:#dddddd;--pan:#f6f6f6;--red:#2b5d63;--sl:#2b5d63;--p2:#d5e4e5;--p3:#a9c6c9;--on:#fff;--paper:#ffffff;--blue-pale:#eef3f2}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--bf);overflow-x:clip}
+h1,h2,h3{font-family:var(--hf);font-weight:var(--hw,700);letter-spacing:-.01em;line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,4.4vw,48px)}
+h2{font-size:26px;margin-bottom:14px}
+h3{font-size:19px}
+a{color:var(--sl)}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.demo{background:#efe9dc;color:#4a3f2a;font-size:13px;padding:6px max(5vw,16px);text-align:center}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+header .in{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:var(--hf);font-weight:700;font-size:23px;margin-right:auto}
+.logo i{width:26px;height:26px;border-radius:50%;background:var(--red);display:block;}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:var(--ink);text-decoration:none;padding:9px 14px;border:1px solid transparent;font-weight:500}
+nav a:hover{border-color:var(--line)}nav a.on{border-color:var(--line);background:#fff}
+.lede{font-size:18px;color:var(--mut);max-width:62ch;margin:14px 0 0}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.srch{display:flex;gap:8px}
+input,select,button{font:inherit;font-size:16px}
+input,select{border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:6px;padding:10px 12px;min-height:44px;width:100%}
+button,.btn{background:var(--red);color:#fff;border:1px solid var(--red);border-radius:4px;padding:10px 16px;min-height:44px;cursor:pointer;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
+.btn.alt,button.alt{background:#fff;color:var(--sl);border:1px solid var(--red)}
+:focus-visible{outline:3px solid var(--sl);outline-offset:2px}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:28px 20px;margin-top:32px}
+.cv{display:flex;flex-direction:column;text-decoration:none;color:var(--ink)}
+.cover{aspect-ratio:3/4.1;background:#fff;color:var(--ink);border:1px solid var(--rule);border-top:0;padding:0;display:flex;flex-direction:column;position:relative;box-shadow:0 2px 6px rgba(0,0,0,.08);transition:transform .2s}
+.cover::before{content:"";display:block;height:36%;background:var(--c);order:-1}
+.cover::after{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:var(--c)}
+.cover .no{font-size:13px;position:absolute;top:12px;left:14px;color:#fff;font-weight:600}
+.cover .ti{font-weight:700;font-size:19px;line-height:1.15;padding:14px 14px 0;text-wrap:balance}
+.cover .mk{display:none}
+.cover .ed{font-size:13px;color:var(--mut);margin-top:auto;padding:0 14px 18px}
+.cv:hover .cover{aspect-ratio:3/4.1;background:#fff;color:var(--ink);border:1px solid var(--rule);border-top:0;padding:0;display:flex;flex-direction:column;position:relative;box-shadow:0 2px 6px rgba(0,0,0,.08);transition:transform .2s}
+.cv .meta{font-size:13px;color:var(--mut);margin-top:10px}
+.cv .new{color:var(--sl);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;border-top:1px solid var(--rule);padding-top:24px}
+.cols p{color:var(--mut);margin:6px 0 0}
+.pan{background:var(--pan);border-block:1px solid var(--rule)}
+.feed{list-style:none;padding:0;margin:0}
+.feed li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--rule)}
+.feed .d{color:var(--mut);font-size:14px;white-space:nowrap}
+.rp{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:40px}
+.rp aside{position:sticky;top:90px;align-self:start;display:grid;gap:12px}
+.rp aside .cover{aspect-ratio:3/4.1;background:#fff;color:var(--ink);border:1px solid var(--rule);border-top:0;padding:0;display:flex;flex-direction:column;position:relative;box-shadow:0 2px 6px rgba(0,0,0,.08);transition:transform .2s}
+.rp aside .cover .ti{font-weight:700;font-size:19px;line-height:1.15;padding:14px 14px 0;text-wrap:balance}
+.crumb{font-size:14px;color:var(--mut);margin-bottom:10px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:4px;background:#eeeeee;margin-right:6px;white-space:nowrap}
+.tag.cur{background:var(--p2);color:var(--sl)}
+.sec{border-top:1px solid var(--rule);padding-top:22px;margin-top:28px}
+.keys{padding-left:0;list-style:none;counter-reset:k;margin:0}
+.keys li{padding:10px 0 10px 44px;position:relative;border-bottom:1px solid var(--rule)}
+.keys li::before{counter-increment:k;content:counter(k);position:absolute;left:0;top:8px;width:30px;height:30px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:600;font-size:14px}
+.chg{list-style:none;padding:0;margin:0}
+.chg li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:6px 0}
+.chg b{width:24px;height:24px;border-radius:4px;display:grid;place-items:center;font-size:14px;color:#fff}
+.chg .p{background:#56602c}.chg .m{background:#8f3a27}.chg .u{background:#2b5d63}
+.viewer{background:var(--pan);border-radius:8px;padding:16px}
+.vbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.page{background:var(--paper);color:#222;aspect-ratio:1/1.3;max-width:520px;margin:0 auto;padding:7% 9%;box-shadow:0 6px 18px -8px rgba(0,0,0,.35);overflow:hidden}
+.page .hd{font-size:12px;color:#777;display:flex;justify-content:space-between;border-bottom:1px solid #ddd;padding-bottom:6px;margin-bottom:16px}
+.page h4{margin:0 0 12px;font-size:clamp(15px,2.4vw,20px)}
+.ln{height:7px;background:#d7d3cb;border-radius:2px;margin:0 0 9px}
+.chart{display:flex;align-items:flex-end;gap:6%;height:24%;margin:16px 0;border-bottom:1px solid #999}
+.chart i{flex:1;background:var(--c)}
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-bottom:12px}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mut);font-weight:600;border-bottom:1px solid var(--ink);padding:8px 10px}
+td{border-bottom:1px solid var(--rule);padding:10px;vertical-align:top}
+td.n{white-space:nowrap}
+.sw{display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--c);margin-right:8px}
+.filt{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:10px;margin:18px 0}
+.note{font-size:14px;color:var(--mut)}
+.sub{display:flex;gap:8px;flex-wrap:wrap}
+.sub input{flex:1 1 200px;width:auto}
+.ok{font-size:14px;color:#56602c;margin:8px 0 0;min-height:1.4em}
+.prose{max-width:70ch}
+.prose h2{margin-top:32px}
+.cite{background:var(--pan);padding:14px;border-radius:6px;font-size:14px;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--rule);color:var(--mut);font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+.empty{padding:24px 0;color:var(--mut)}
+.plan{margin:0;padding-left:24px}
+.plan li{padding:6px 0;font-size:18px;font-weight:600}
+.sees{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
+.see{display:grid;gap:4px;padding:12px 14px;border:1px solid var(--rule);border-left:2px solid var(--c);border-radius:6px;text-decoration:none;color:var(--ink);margin:12px 0}
+.sees .see{margin:0}
+.see:hover{background:var(--pan)}
+.rd{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:48px}
+.toc{position:sticky;top:90px;align-self:start;display:grid;gap:10px;font-size:15px}
+.toc ol{margin:0;padding-left:20px}
+.toc li{padding:3px 0}
+.toc .tsub a{padding:2px 0;line-height:1.35}
+.ch{border-top:1px solid var(--rule);margin-top:32px;padding-top:4px}
+.bars{margin:18px 0;padding:14px;background:var(--pan);border-radius:6px;display:grid;gap:6px;font-size:13px}
+.bars figcaption{color:var(--mut);margin-bottom:4px}
+.bars div{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;gap:8px}
+.bars i{display:block;height:14px;background:var(--c);border-radius:2px}
+.res{display:grid;gap:10px;margin-top:16px;max-width:820px}
+.hit{display:grid;gap:4px;padding:12px 14px;border:1px solid var(--rule);border-radius:6px;text-decoration:none;color:var(--ink);border-left:2px solid var(--c)}
+.hit:hover{background:var(--pan)}
+mark{background:#f1dfb4;color:inherit;padding:0 2px;border-radius:2px}
+.qa{background:var(--blue-pale);color:var(--ink);border-block:1px solid var(--p2)}
+.qa input{background:#fff;border-color:var(--p3)}
+
+.qa .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.qa .chips button{background:#fff;color:var(--sl);border:1px solid var(--p3);white-space:normal;text-align:left;font-weight:600}
+
+
+.ares{margin-top:14px}
+.ans{padding-left:20px;margin:6px 0}
+.ans li{padding:4px 0}
+@media(max-width:860px){.rd{grid-template-columns:minmax(0,1fr)}.toc{position:static;border-bottom:1px solid var(--rule);padding-bottom:16px}}
+@media(max-width:860px){.top,.rp{grid-template-columns:minmax(0,1fr)}.rp aside{position:static;grid-template-columns:140px minmax(0,1fr);align-items:start}.rp aside .cover .ti{font-size:17px}.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){header{position:static}.shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.cover .ti{font-size:17px}.filt,.cmp{grid-template-columns:minmax(0,1fr)}.feed li{grid-template-columns:minmax(0,1fr);gap:2px}table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--mut);text-align:left}.art{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.cover{transition:none}}
+.etage{margin-top:40px}
+.etage>h2{font-size:20px;margin:0 0 4px}
+.etage>p{color:var(--mut);margin:0 0 4px;max-width:70ch}
+.etage .shelf{margin-top:16px}
+.cover.prep{background:#fafafa}
+.cover.prep::before,.cover.prep::after{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--c) 55%,#fff) 0 10px,color-mix(in srgb,var(--c) 40%,#fff) 10px 20px)}
+.cover.prep .ti{color:#444}
+.feat{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:32px;align-items:start;margin-top:28px;padding:24px;border:1px solid var(--rule);border-top:1px solid var(--red)}
+.feat .lede{margin-top:8px}
+.feat .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.kf{border:1px solid var(--rule);padding:4px 16px 12px;margin:0}
+.kf table{font-size:15px}
+.kf td:first-child{font-weight:600;width:38%}
+.art{font-size:18px;line-height:1.65}
+.art h2{font-size:28px;margin:56px 0 16px;padding-top:20px;border-top:1px solid var(--rule)}
+.art h3{font-size:21px;margin:36px 0 12px}
+.art img{max-width:100%;height:auto;display:block;margin:20px 0;border:1px solid var(--rule)}
+.art blockquote{margin:24px 0;padding:12px 20px;background:var(--blue-pale);border-left:2px solid var(--red)}
+.art blockquote p:first-child{margin-top:4px}
+.art table{font-size:15px;margin:16px 0}
+.art .tw{overflow-x:auto}
+.art sup{line-height:0;font-size:.7em}
+.art sup a,.art a.footnote-ref{text-decoration:none;font-weight:600;padding:0 2px}
+.art .footnotes{font-size:15px;color:var(--mut);border-top:1px solid var(--rule);margin-top:48px}
+.fnp{display:block;font-size:15px;line-height:1.5;background:#fff;border:1px solid var(--p3);border-left:2px solid var(--red);padding:10px 12px;margin:8px 0;color:var(--ink)}
+.toc .tsub{display:grid;gap:2px;margin:4px 0 6px;padding-left:12px;font-size:14px}
+.toc{max-height:calc(100vh - 110px);overflow:auto}
+.toc a.on{font-weight:700;color:var(--ink)}
+.prepn{background:var(--blue-pale);border:1px solid var(--p2);padding:16px 18px;margin-top:20px}
+.flash{animation:fl 2s ease-out}
+html,.toc,.scroll,.art .tw{scrollbar-width:thin;scrollbar-color:#c3c9c7 transparent}
+::-webkit-scrollbar{width:6px;height:6px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:#c3c9c7;border-radius:3px}::-webkit-scrollbar-thumb:hover{background:#8f9997}
+.eg h3{font:600 13px/1 var(--bf);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin:0;padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.eg ul{list-style:none;margin:0!important;padding:0!important}.eg li{margin:0!important;padding:0!important}.eg li{border-bottom:1px solid var(--rule)}
+.eg li a{display:block;padding:12px 0;color:var(--ink);text-decoration:none;font-family:var(--hf);font-size:18px;line-height:1.35}.eg li a:hover{color:var(--sl)}
+@media(max-width:760px){.ess{grid-template-columns:minmax(0,1fr)!important}}
+.art details.fold{border-top:1px solid var(--rule);margin:56px 0 16px}.art details.fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0 18px}.art details.fold>summary::-webkit-details-marker{display:none}.art details.fold>summary h2{border:0;margin:0;padding:0}.art details.fold>summary::after{content:"";flex:none;width:11px;height:11px;margin:0 6px 6px 0;border-right:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(45deg);transition:transform .2s}.art details.fold[open]>summary::after{transform:rotate(-135deg);margin-bottom:-6px}.art details.fold>summary:hover h2{color:var(--red)}.art details.fold[open]{padding-bottom:8px}
+@keyframes fl{from{background:#f1dfb4}to{background:transparent}}
+@media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}.feat .cover{max-width:200px}.toc{max-height:none}}
+@media(prefers-reduced-motion:reduce){.flash{animation:none}}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:0;margin-top:24px;border-block:1px solid var(--rule)}
+.big div{padding:16px 16px 16px 0;display:grid;gap:4px}
+.big div+div{border-left:1px solid var(--rule);padding-left:16px}
+.big strong{font-size:clamp(30px,3.6vw,40px);line-height:1.05;color:var(--sl);white-space:nowrap}
+.big span{font-size:15px;color:var(--mut)}
+.ess{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.ess>div{padding:14px 16px;border-top:4px solid var(--c2,#2f8a4f);background:var(--pan)}
+.ess .e1{--c2:#56602c}.ess .e2{--c2:#b8503a}.ess .e3{--c2:#d39b2e}
+.ess h3{font-size:17px;margin:0 0 8px}
+.ess ul{margin:0;padding-left:18px;font-size:15px}
+.ess li{padding:3px 0}
+.kfd summary{cursor:pointer;list-style-position:outside}
+@media(max-width:860px){.ess{grid-template-columns:minmax(0,1fr)}.big div+div{border-left:0;padding-left:0;border-top:1px solid var(--rule)}}
+.lab{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:500;letter-spacing:.14em;text-transform:uppercase}
+.lab i{width:16px;height:16px;border-radius:50%;background:var(--c);display:block;flex:none}
+.lab i.o{background:transparent;border:1.5px solid currentColor}
+.rnd{width:46px;height:46px;border-radius:50%;border:1.5px solid currentColor;display:inline-grid;place-items:center;flex:none;font-size:20px;line-height:1}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:8px}
+.gcol{display:grid;grid-template-rows:auto auto;border-right:1px solid var(--line)}
+.gcol:nth-child(3n){border-right:0}
+.gcol:nth-child(n+4){border-top:1px solid var(--line)}
+.tile{padding:24px 26px;min-height:300px;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;background:transparent;border:0;color:var(--ink);text-align:left;font:inherit;cursor:pointer;width:100%;border-radius:0}
+.tile:hover{background:#fff}
+.tile h2{font-size:clamp(28px,2.8vw,40px);line-height:1.08;text-align:center;margin:auto 0;padding:24px 0}
+.tile .cnt{display:flex;align-items:center;justify-content:flex-end;gap:12px;font-weight:600;font-size:18px}
+.ill{min-height:230px;display:grid;place-items:center;border-top:1px solid var(--line)}
+.gcol.flip .ill{border-top:0;border-bottom:1px solid var(--line);order:-1}
+.ill svg{width:min(62%,220px);height:auto}
+.open{background:var(--c);color:var(--on);grid-row:1/3;display:flex;flex-direction:column}
+.open .oh{padding:24px 26px 18px;border-bottom:1px solid color-mix(in srgb,var(--on) 35%,transparent)}
+.open .oh div{display:flex;justify-content:space-between;align-items:center}
+.open .oh h2{font-size:32px;margin-top:14px}
+.open .oh button{background:transparent;color:inherit;border:1.5px solid currentColor;border-radius:50%;width:46px;height:46px;padding:0;min-height:0}
+.open a.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 26px;border-bottom:1px solid color-mix(in srgb,var(--on) 35%,transparent);color:inherit;text-decoration:none;font-weight:600;font-size:17px}
+.open a.row:hover{background:color-mix(in srgb,#fff 25%,transparent)}
+.open a.row.pub{background:#fff;color:var(--ink)}
+.pill{flex:none;font-size:13px;font-weight:500;font-style:italic;border:1px solid currentColor;border-radius:99px;padding:3px 12px;white-space:nowrap}
+.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 56px;align-items:end;padding-bottom:28px}
+.note-top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px max(5vw,16px);border-bottom:1px solid var(--line);background:#fff}
+.note-top .lab i{width:22px;height:22px;box-shadow:0 0 0 5px #fff,0 0 0 6.5px var(--ink)}
+.note-top button{background:transparent;color:var(--ink);border:0;font-weight:600;font-size:17px}
+.nt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);background:#fff;border-bottom:1px solid var(--line)}
+.nt .main{padding:clamp(28px,5vw,72px) max(5vw,16px)}
+.nt .main h1{font-size:clamp(40px,6vw,76px);line-height:1;letter-spacing:-.025em}
+.nt .main .st{font-family:var(--hf);font-weight:500;font-size:clamp(20px,2.2vw,28px);margin:14px 0 0;line-height:1.2}
+.nt .main .ld{font-size:20px;margin:28px 0 0;max-width:62ch}
+.cta{display:flex;align-items:center;gap:18px;background:var(--c);color:var(--on);padding:20px 24px;text-decoration:none;margin-top:32px;font-size:19px}
+.cta strong{font-weight:600}
+.cta .rnd{margin-left:auto}
+.cta2{display:inline-flex;margin-top:12px}
+.figs{background:var(--tint);border-left:1px solid var(--line);display:grid;align-content:start}
+.figs div{padding:30px 32px;border-bottom:1px solid var(--line);display:grid;gap:6px}
+.figs div:last-child{border-bottom:0}
+.figs strong{font-family:var(--hf);font-weight:600;font-size:clamp(38px,4vw,54px);line-height:1;color:var(--dk);letter-spacing:-.02em}
+.figs span{font-size:17px;line-height:1.35}
+.figs .ill{border:0;min-height:320px;height:100%}
+.body{max-width:900px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gcol{border-right:1px solid var(--line)!important}.gcol:nth-child(2n){border-right:0!important}.gcol:nth-child(n+3){border-top:1px solid var(--line)}.nt{grid-template-columns:minmax(0,1fr)}.figs{border-left:0;border-top:1px solid var(--line)}.intro{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.gcol{border-right:0!important}.gcol+.gcol{border-top:1px solid var(--line)}.tile{min-height:220px}.ill{min-height:170px}.gcol.flip .ill{order:0;border-bottom:0;border-top:1px solid var(--line)}}
+.thp{position:fixed;right:12px;bottom:12px;z-index:30;background:#fff;border:1px solid var(--line);padding:10px 12px;box-shadow:0 6px 20px rgba(0,0,0,.15);font-family:Arial,sans-serif;font-size:14px;max-width:calc(100vw - 24px)}
+.thp p{margin:0 0 8px;font-weight:700}
+.thp div{display:flex;gap:6px;flex-wrap:wrap}
+.thp button{background:#fff;color:#111;border:1px solid #111;min-height:40px;padding:6px 12px;border-radius:0;font:600 14px Arial,sans-serif}
+.thp button[aria-pressed=true]{background:#111;color:#fff}
+[data-th=a] .tile h2{text-align:left;font-size:clamp(28px,2.6vw,38px)}
+[data-th=a] .tile .cnt{justify-content:space-between}
+[data-th=a] .lab{letter-spacing:.04em;text-transform:none;font-style:italic;font-family:var(--hf);font-size:17px}
+[data-th=b] .grid,[data-th=b] .gcol,[data-th=b] .ill,[data-th=b] header,[data-th=b] .note-top,[data-th=b] .nt,[data-th=b] .figs div{border-width:2px!important}
+[data-th=b] .tile h2{text-align:left;text-transform:uppercase;font-size:clamp(26px,2.5vw,36px);letter-spacing:-.01em;line-height:1}
+[data-th=b] .nt .main h1{text-transform:uppercase;letter-spacing:-.02em}
+[data-th=b] .rnd{border-radius:0}
+[data-th=b] .lab i{border-radius:0}
+[data-th=c] .tile h2{text-align:left;font-size:clamp(26px,2.4vw,34px)}
+[data-th=c] .lab{font-family:var(--hf);letter-spacing:.06em}
+[data-th=c] .tile .cnt{justify-content:space-between}
+[data-th=c] .figs strong{font-variant-numeric:tabular-nums}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="demo">Site en préparation : les premiers rapports paraîtront prochainement.</div>
+<header><div class="in">
+<a class="logo" href="#accueil"><i></i>Politiques en revue</a>
+<nav><a href="#accueil" data-n="accueil">Les rapports</a><a href="#recherche" data-n="recherche">Rechercher</a><a href="#archives" data-n="archives">Archives</a><a href="#a-propos" data-n="a-propos">À propos</a></nav>
+</div></header>
+<main id="app"><p class="band">Chargement…</p></main>
+<footer class="band"><div class="in">
+<div><strong style="color:var(--ink)">Politiques en revue</strong><br>Des rapports pour comprendre les choix publics avant 2027.</div>
+<div>Contact : à venir<br>Licence des contenus : à définir</div>
+<div><a href="#archives">Toutes les versions</a><br><a href="#a-propos">Méthode et citation</a></div>
+</div></footer>
+<script>
+{
+const ET=[["La contrainte commune","Le cadre financier dans lequel s'inscrivent tous les autres choix."],
+["Les forces de fond","Les tendances lentes qui façonnent la société et l'économie."],
+["Les chocs extérieurs","Les contraintes qui viennent du climat et du monde."],
+["Sécurité, cohésion et biens essentiels","Ce que les Français attendent au quotidien de l'action publique."],
+["La capacité de décider","Les conditions pour tenir des choix dans la durée."],
+["La synthèse","L'ensemble des rapports mis en perspective."]];
+const K='#1d1d1d',SW='stroke="'+K+'" stroke-width="1.6" fill="none"';
+const hat=(x,y,w,h,g)=>{let o='';for(let i=-h;i<w;i+=g)o+=`<line x1="${x+Math.max(i,0)}" y1="${y+Math.max(-i,0)}" x2="${x+Math.min(i+h,w)}" y2="${y+Math.min(h,w-i)}" stroke="${K}" stroke-width="1.2"/>`;return o};
+const TH={
+a:{name:"A · Atlas",desc:"Serif éditorial, tons de terre, gravures à hachures",bg:"#fbfaf6",hf:'"Newsreader",Georgia,serif',bf:'"Source Sans 3",Arial,sans-serif',hw:600,
+ col:[["#b8503a","#fff","#8f3a27"],["#3f7f86","#fff","#2b5d63"],["#7d8a45","#fff","#56602c"],["#d39b2e","#221700","#7d5608"],["#7f4a78","#fff","#62345c"],["#262626","#fff","#262626"]],
+ art:[
+ ()=>`<rect x="94" y="52" width="12" height="108" ${SW}/>${hat(94,52,12,108,6)}<path d="M70 172h60l-8-12h-44z" ${SW}/><path d="M92 52l8-10l8 10z" fill="${K}"/><line x1="34" y1="66" x2="166" y2="40" stroke="${K}" stroke-width="2.4"/><path d="M34 66l-18 48M34 66l18 48M166 40l-18 48M166 40l18 48" stroke="${K}" stroke-width="1.2"/><path d="M12 114h44a22 14 0 0 1-44 0z" fill="C"/><path d="M144 88h44a22 14 0 0 1-44 0z" ${SW}/><ellipse cx="34" cy="107" rx="14" ry="5" ${SW}/><ellipse cx="34" cy="101" rx="14" ry="5" ${SW}/><ellipse cx="34" cy="95" rx="14" ry="5" ${SW}/>`,
+ ()=>{const w=[20,32,46,58,66,72,74,72,68];return w.map((x,i)=>{const y=28+i*16;return `<rect x="${100-x-1}" y="${y}" width="${x}" height="13" ${i<3?'fill="C"':SW}/><rect x="${101}" y="${y}" width="${x-2+(i<4?4:0)}" height="13" ${i<3?'fill="C"':SW}/>${i>=3?hat(101,y,x-2+(i<4?4:0),13,6):''}`}).join('')+`<line x1="100" y1="20" x2="100" y2="178" stroke="${K}" stroke-width="1.2"/>`},
+ ()=>{const cx=100,cy=92,r=56;let o=`<circle cx="${cx}" cy="${cy}" r="${r}" ${SW}/><ellipse cx="${cx}" cy="${cy}" rx="22" ry="${r}" ${SW}/><ellipse cx="${cx}" cy="${cy}" rx="44" ry="${r}" ${SW}/><line x1="${cx}" y1="${cy-r}" x2="${cx}" y2="${cy+r}" ${SW}/>`;[-34,-12,12,34].forEach(d=>{const h=Math.sqrt(r*r-d*d);o+=`<line x1="${cx-h}" y1="${cy+d}" x2="${cx+h}" y2="${cy+d}" ${SW}/>`});return o+`<path d="M10 150q15-16 30 0t30 0t30 0t30 0t30 0t30 0V184H10z" fill="C"/><path d="M10 164q15-14 30 0t30 0t30 0t30 0t30 0t30 0" stroke="#fbfaf6" stroke-width="2" fill="none"/>`},
+ ()=>[50,100,150].map((x,i)=>`<path d="M${x-22} 160V112L${x} 84L${x+22} 112V160Z" ${i===1?'fill="C"':SW}/>${i!==1?hat(x-22,126,44,34,7)+`<rect x="${x-7}" y="132" width="14" height="28" fill="#fbfaf6" stroke="${K}" stroke-width="1.6"/>`:`<rect x="${x-7}" y="132" width="14" height="28" fill="#fbfaf6"/><rect x="${x-4}" y="100" width="8" height="10" fill="#fbfaf6"/>`}`).join('')+`<line x1="14" y1="160" x2="186" y2="160" stroke="${K}" stroke-width="2"/><path d="M14 172h172" stroke="${K}" stroke-width="1.2" stroke-dasharray="4 6"/>`,
+ ()=>{let o='';[[34,7],[52,10],[70,13],[88,16]].forEach(([r,n])=>{for(let i=0;i<n;i++){const a=Math.PI*(1-i/(n-1));o+=`<circle cx="${(100+r*Math.cos(a)).toFixed(1)}" cy="${(150-r*Math.sin(a)).toFixed(1)}" r="4.2" ${SW}/>`}});return o+`<rect x="84" y="140" width="32" height="22" fill="C"/><line x1="70" y1="162" x2="130" y2="162" stroke="${K}" stroke-width="1.6"/>${hat(20,166,160,12,7)}<rect x="20" y="166" width="160" height="12" ${SW}/>`},
+ ()=>{const h=[78,96,70,104,88,74,100,82,92,68,98,86,76,94];return h.map((v,i)=>`<rect x="${22+i*10}" y="${160-v}" width="8" height="${v}" ${SW}/>`).join('')+`<rect x="164" y="40" width="18" height="120" fill="C"/><line x1="14" y1="160" x2="188" y2="160" stroke="${K}" stroke-width="2.4"/>${hat(14,162,174,10,6)}`}]},
+b:{name:"B · Affiche",desc:"Linéale grasse en capitales, couleurs franches, formes pleines",bg:"#ffffff",hf:'"Archivo",Arial,sans-serif',bf:'"Archivo",Arial,sans-serif',hw:900,
+ col:[["#7b2ff7","#fff","#5a1fd1"],["#f2b631","#241a00","#8a6300"],["#00a39a","#fff","#00756e"],["#ff6fa8","#2a0716","#b8346b"],["#111111","#fff","#111111"],["#9aa0a6","#111","#4a4f55"]],
+ art:[()=>`<rect x="30" y="30" width="110" height="110" fill="C"/><circle cx="130" cy="130" r="45" fill="none" stroke="${K}" stroke-width="3"/>`,
+ ()=>[[30,90],[75,50],[120,120]].map((b,i)=>`<rect x="${b[0]+10}" y="${170-b[1]}" width="38" height="${b[1]}" ${i===1?'fill="C"':`fill="none" stroke="${K}" stroke-width="3"`}/>`).join('')+`<line x1="25" y1="170" x2="175" y2="170" stroke="${K}" stroke-width="3"/>`,
+ ()=>`<path d="M30 170L100 30L170 170Z" fill="C"/><path d="M60 170a40 40 0 0 1 80 0" fill="none" stroke="${K}" stroke-width="3"/>`,
+ ()=>[[40,40,'M40 110a70 70 0 0 1 70-70v70z'],[0,0,'M120 40a70 70 0 0 1 70 70h-70z'],[0,0,'M110 120v70a70 70 0 0 1-70-70z'],[0,0,'M120 120h70a70 70 0 0 1-70 70z']].map((q,i)=>`<path d="${q[2]}" ${i===2?'fill="C"':`fill="none" stroke="${K}" stroke-width="3"`} transform="translate(-15 -15)"/>`).join(''),
+ ()=>[0,1,2].map(i=>`<path d="M${40+i*40} 40l40 60l-40 60" fill="none" stroke="${i===2?'C':K}" stroke-width="${i===2?18:3}"/>`).join(''),
+ ()=>[[30,30],[100,30],[30,100],[100,100]].map((q,i)=>`<rect x="${q[0]}" y="${q[1]}" width="70" height="70" ${i===3?'fill="C"':`fill="none" stroke="${K}" stroke-width="3"`}/>`).join('')]},
+c:{name:"C · Données",desc:"Grotesque technique, pastels, motifs tirés des graphiques",bg:"#f3f5f4",hf:'"Space Grotesk",Arial,sans-serif',bf:'"IBM Plex Sans",Arial,sans-serif',hw:600,
+ col:[["#b9a4ff","#1d1440","#5b46c9"],["#8fe0c8","#0f2a22","#1f7f62"],["#f2c98a","#2a1a04","#9a6212"],["#f4a3b5","#2e0c15","#a83a55"],["#8fd6e8","#0b2730","#1f6f85"],["#2b2b2b","#fff","#2b2b2b"]],
+ art:[()=>[50,70,62,88,120].map((h,i)=>`<rect x="${28+i*30}" y="${170-h}" width="22" height="${h}" ${i===4?'fill="C"':SW}/>`).join('')+`<line x1="20" y1="90" x2="180" y2="90" stroke="${K}" stroke-width="1.4" stroke-dasharray="5 5"/><line x1="20" y1="170" x2="180" y2="170" ${SW}/>`,
+ ()=>`<path d="M20 150C60 148 80 120 110 100S160 50 180 40" ${SW}/><path d="M20 150C60 148 80 120 110 100S160 50 180 40V170H20Z" fill="C" opacity=".55"/><circle cx="180" cy="40" r="8" fill="${K}"/><line x1="20" y1="170" x2="180" y2="170" ${SW}/>`,
+ ()=>{let s=7,o='';const r=()=>(s=s*16807%2147483647)/2147483647;for(let i=0;i<26;i++)o+=`<circle cx="${30+r()*140}" cy="${30+r()*140}" r="${3+r()*5}" ${SW}/>`;return o+'<circle cx="128" cy="70" r="26" fill="C"/>'},
+ ()=>Array.from({length:49},(_,i)=>`<rect x="${32+(i%7)*20}" y="${32+Math.floor(i/7)*20}" width="15" height="15" ${i<20?'fill="C"':SW}/>`).join(''),
+ ()=>`<line x1="20" y1="100" x2="180" y2="100" ${SW}/>`+[30,62,94,126,158].map((x,i)=>`<circle cx="${x}" cy="100" r="${i===4?16:8}" ${i===4?'fill="C"':'fill="#fff" stroke="'+K+'" stroke-width="1.6"'}/>`).join('')+`<line x1="158" y1="70" x2="158" y2="40" ${SW}/>`,
+ ()=>Array.from({length:6},(_,k)=>{const x=25+(k%3)*55,y=40+Math.floor(k/3)*70;return `<line x1="${x}" y1="${y+50}" x2="${x+45}" y2="${y+50}" ${SW}/>`+[0,1,2,3].map(j=>`<rect x="${x+2+j*11}" y="${y+50-((k*7+j*13)%35+10)}" width="8" height="${(k*7+j*13)%35+10}" ${k===4?'fill="C"':'fill="'+K+'"'}/>`).join('')}).join('')]}};
+let th='a';
+const col=r=>TH[th].col[r.e][0];
+const art=(e,c)=>`<svg viewBox="0 0 200 200" aria-hidden="true">${TH[th].art[e]().replace(/"C"/g,'"'+(c||TH[th].col[e][0])+'"')}</svg>`;
+const vars=e=>{const c=TH[th].col[e];return `--c:${c[0]};--on:${c[1]};--dk:${c[2]};--tint:color-mix(in srgb,${c[0]} 20%,#fff)`};
+function applyTh(){const t=TH[th],st=document.documentElement.style;document.documentElement.dataset.th=th;st.setProperty('--bg',t.bg);st.setProperty('--hf',t.hf);st.setProperty('--bf',t.bf);st.setProperty('--hw',t.hw);
+  const pk=document.getElementById('thp');if(pk)pk.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.th===th)));const d=document.getElementById('thd');if(d)d.textContent=t.desc;}
+let openEt=-1;
+/* Contenu de la fiche du rapport publié : à remplir à la parution. */
+const ESS=[];
+const DOC_META={big:[],sub:"",lead:"",keys:[],parts:[]};
+const R=[
+["finances",1,"Les finances publiques et la dette","Le niveau du déficit et de la dette, ce qui les a fait monter, l'effort nécessaire pour les stabiliser et les façons de le répartir.",0],
+["demographie",2,"La démographie et le vieillissement","Natalité, retraites et grand âge : ce que les évolutions de la population imposent aux finances publiques et aux politiques sociales.",1],
+["immigration",3,"L'immigration et l'intégration","Flux migratoires, asile, accès à l'emploi et intégration, traités comme une politique publique à part entière.",1],
+["travail",4,"Le travail, les revenus et le pouvoir d'achat","Emploi des jeunes et des seniors, coût du travail, salaires et pouvoir d'achat.",1],
+["productivite",5,"La productivité, l'innovation et l'industrie","Croissance, innovation, intelligence artificielle, réindustrialisation et coût de l'énergie.",1],
+["ecole",6,"L'école et les compétences","Le niveau des élèves et des adultes, les inégalités scolaires et les leviers pour les réduire.",1],
+["climat",7,"Le climat : réduire les émissions et s'adapter","Budget carbone, adaptation des territoires, eau, agriculture et précarité énergétique.",2],
+["defense",8,"La défense, l'Europe et les dépendances stratégiques","Effort militaire, souveraineté économique et place de la France dans l'Union européenne.",2],
+["securite",9,"La sécurité intérieure et la justice","Délinquance, police, fonctionnement de la justice et prisons.",3],
+["sante",10,"La santé et l'accès aux soins","Déserts médicaux, soins primaires, hôpital et financement de l'assurance maladie.",3],
+["pauvrete",11,"La pauvreté, les inégalités et l'héritage","Pauvreté, écarts de revenus et de patrimoine, transmission et fiscalité de l'héritage.",3],
+["logement",12,"Le logement","Coût du logement, construction, aides publiques, et effets sur l'emploi, la natalité et le climat.",3],
+["territoires",13,"Les territoires et les services publics","Accès aux services publics, fractures territoriales et situation des outre-mer.",3],
+["democratie",14,"La démocratie et la gouvernance du long terme","Confiance dans les institutions, capacité à décider sur le long terme et lien social.",4],
+["synthese","S","Le rapport de synthèse","Les quatorze rapports mis en perspective, avec les points où experts et opinion divergent.",5]
+].map(a=>a[5]==='pub'?{id:a[0],n:a[1],t:a[2],e:a[3],d:a[4],pub:true,full:a[2],file:'rapports/dette-v1.html',v:[{n:'1',d:'2026-12',pdf:'pdf/politiques-en-revue_dette-publique_v1.pdf',ch:[["+","Première version"]]}]}:{id:a[0],n:a[1],t:a[2],d:a[3],e:a[4],pub:false,v:[]});
+const RB=id=>R.find(r=>r.id===id);
+const LIVE=R.some(r=>r.pub);
+/* Liens entre rapports : [partie, section, rapport cible, phrase]. À remplir à la parution. */
+const LK=[];
+const M=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
+const fd=s=>{const p=s.split('-').map(Number);return (p[2]?p[2]+(p[2]===1?'er ':' '):'')+M[p[1]-1]+' '+p[0]};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nz=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const app=document.getElementById('app');
+const cover=r=>`<div class="cover${r.pub?'':' prep'}" style="--c:${col(r)}"><span class="no">${r.n==='S'?'Synthèse':'Rapport n° '+r.n}</span><span class="ti">${esc(r.t)}</span><span class="ed">${r.pub?'Version '+r.v[0].n+' · '+fd(r.v[0].d):'En préparation'}</span></div>`;
+const card=r=>`<a class="cv" href="#${r.id}">${cover(r)}</a>`;
+const subForm=id=>`<p class="note">L'abonnement par e-mail ouvrira avec la parution du premier rapport.</p>`;
+const sym={"+":["p","+"],"~":["u","↻"],"−":["m","−"]};
+const chg=l=>`<ul class="chg">${l.map(([k,t])=>`<li><b class="${sym[k][0]}">${sym[k][1]}</b><span>${esc(t)}</span></li>`).join('')}</ul>`;
+
+/* ---- the real report: loaded from its own file, indexed for search ---- */
+let DOC=null,IDX=[];
+const loadDoc=()=>DOC?Promise.resolve(DOC):fetch(RB('finances').file).then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(t=>{
+  const d=new DOMParser().parseFromString('<div id="root">'+t+'</div>','text/html'),root=d.getElementById('root');
+  root.querySelectorAll('table').forEach(tb=>{const w=d.createElement('div');w.className='tw';tb.replaceWith(w);w.appendChild(tb)});
+  let h='synthese',ht='Synthèse',i=0;
+  root.querySelectorAll('h2,h3,p,li,td').forEach(el=>{
+    if(el.closest('.footnotes'))return;
+    if(/^H[23]$/.test(el.tagName)){if(el.id){h=el.id;ht=el.textContent}return}
+    if(el.tagName!=='TD'&&el.closest('li')&&el.tagName==='P')return;
+    const c=el.cloneNode(true);c.querySelectorAll('.footnote-ref').forEach(x=>x.remove());
+    const txt=c.textContent.replace(/\s+/g,' ').trim();if(txt.length<40)return;
+    const id=el.id||('p-'+(++i));el.id=id;
+    const st=el.querySelector(':scope>strong');
+    IDX.push({id,h,ht,txt,lead:st&&el.firstElementChild===st?st.textContent:txt.split(/(?<=[.!?])\s/)[0],n:nz(txt)});
+  });
+  DOC=root.innerHTML;return DOC});
+
+const STOP=new Set(['les','des','une','est','que','qui','quoi','pour','dans','sur','par','avec','sont','pas','plus','comment','quel','quels','quelle','quelles','combien','pourquoi','aux','ces','leur','leurs','cette','entre','faut','peut','font','fait','ont','elle','ils','son','ses','tout','faire','france','francais']);
+const words=q=>[...new Set(nz(q).split(/[^a-z0-9]+/).filter(x=>x.length>2&&!STOP.has(x)))];
+function hits(q){const w=words(q);if(!w.length)return[];
+  return IDX.map(p=>{let sc=0;w.forEach(x=>{if(p.n.includes(x))sc+=1+(nz(p.ht).includes(x)?.5:0)+(nz(p.lead).includes(x)?.5:0)});return {p,sc}}).filter(x=>x.sc>0).sort((a,b)=>b.sc-a.sc||a.p.txt.length-b.p.txt.length).map(x=>x.p)}
+const acc={e:'[eéèêë]',a:'[aàâä]',i:'[iîï]',o:'[oôö]',u:'[uùûü]',c:'[cç]'};
+const mark=(t,q)=>{let h=esc(t);words(q).forEach(x=>{h=h.replace(new RegExp('('+[...x].map(c=>acc[c]||c).join('')+')','gi'),'<mark>$1</mark>')});return h};
+const snip=(p,q)=>{const w=words(q),i=Math.max(0,Math.min(...w.map(x=>p.n.indexOf(x)).filter(x=>x>=0)));const a=Math.max(0,i-110);return (a?'…':'')+p.txt.slice(a,a+300)+(a+300<p.txt.length?'…':'')};
+const secLabel=p=>{const m=p.h.match(/^section-(\d+)-(\d+)$/),pa=p.h.match(/^partie-(\d+)$/),s=p.h.match(/^synthese-(\d+)$/);return m?`Section ${m[1]}.${m[2]}`:pa?`Partie ${pa[1]}`:s?`Synthèse, point ${s[1]}`:p.ht};
+const go=id=>`href="#finances-lire" data-go="${id}"`;
+
+/* ---- views ---- */
+function home(){
+  return `<section class="band" style="padding-bottom:0"><div class="in">
+  <div class="intro"><div><h1>Comprendre les grands choix publics avant 2027</h1><p class="lede">Quatorze rapports et une synthèse sur les enjeux qui appellent l'action de l'État en vue des élections de 2027. Chacun dresse un état des lieux rigoureux et non partisan et présente les options portées au débat.</p></div>
+  ${LIVE?`<form class="srch" id="sf" role="search"><label for="q" style="position:absolute;left:-9999px">Rechercher</label><input id="q" type="search" placeholder="Chercher dans les rapports : niches fiscales, taux…"><button>Chercher</button></form>`:''}</div></div></section>
+  <div class="grid" id="grid">${grid()}</div>
+  ${LIVE?`<section class="band qa"><div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px 48px;align-items:start">
+  <div><h2>Poser une question aux rapports</h2><p>Posez une question en langage courant. La réponse s'appuie uniquement sur le texte des rapports parus et renvoie aux passages utilisés.</p>
+  <div class="chips">${["Pourquoi la dette augmente-t-elle toute seule ?","Combien rapporteraient les niches fiscales ?","Que proposent les candidats pour réduire le déficit ?"].map(t=>`<button class="alt" data-ask="${esc(t)}">${esc(t)}</button>`).join('')}</div></div>
+  <div><form id="af" class="srch"><label for="aqq" style="position:absolute;left:-9999px">Votre question</label><input id="aqq" placeholder="Votre question…"><button>Demander</button></form><div id="ares" class="ares" aria-live="polite"></div></div>
+  </div></section>`:''}
+  <section class="band"><div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px">
+  <div><h2>Comment lire ces rapports</h2><p>Chaque rapport s'ouvre sur une synthèse de quelques pages, puis monte progressivement en précision. Les titres énoncent la conclusion de chaque partie, chaque chiffre renvoie à sa source, et un glossaire définit les termes techniques.</p><p><a href="#a-propos">La méthode en détail</a></p></div>
+  <div><h2>Être prévenu</h2><p>Abonnez-vous pour recevoir un court message à la parution d'un rapport ou d'une nouvelle version, avec ce qui a changé.</p>${subForm('em1')}</div>
+  </div></section>`;
+}
+function grid(){
+  return ET.map((e,i)=>{const rs=R.filter(r=>r.e===i),np=rs.filter(r=>r.pub).length;
+    if(openEt===i)return `<div class="gcol" style="${vars(i)}"><div class="open"><div class="oh"><div><span class="lab"><i class="o"></i>${i<5?'Étage '+(i+1):'Synthèse'}</span><button data-et="-1" aria-label="Refermer">‹</button></div><h2>${esc(e[0])}</h2></div>${rs.map(r=>`<a class="row${r.pub?' pub':''}" href="#${r.id}"><span>${r.n!=='S'?r.n+'. ':''}${esc(r.t)}</span>${r.pub?'<span class="rnd" style="width:34px;height:34px;font-size:16px">›</span>':'<span class="pill">En préparation</span>'}</a>`).join('')}</div></div>`;
+    return `<div class="gcol${i%2?' flip':''}" style="${vars(i)}"><button class="tile" data-et="${i}" aria-expanded="false"><span class="lab"><i></i>${i<5?'Étage '+(i+1):'Synthèse'}</span><h2>${esc(e[0])}</h2><span class="cnt">${rs.length} rapport${rs.length>1?'s':''}${np?` · ${np} paru`:''}<span class="rnd">›</span></span></button><div class="ill">${art(i)}</div></div>`}).join('');
+}
+
+function noteTop(r){return `<div class="note-top" style="${vars(r.e)}"><span class="lab"><i></i>${r.e<5?'Étage '+(r.e+1)+' · ':''}${esc(ET[r.e][0])}</span><button id="shr">Partager ↗</button></div>`}
+function report(r){
+  if(!r.pub){const from=RB('finances').pub?LK.filter(l=>l[2]===r.id):[];
+    return `${noteTop(r)}<div class="nt" style="${vars(r.e)}"><div class="main"><p class="crumb"><a href="#accueil">Les rapports</a> / ${r.n==='S'?'Synthèse':'Rapport n° '+r.n}</p><h1>${esc(r.t)}</h1><p class="ld">${esc(r.d)}</p><p style="margin-top:20px"><span class="pill">En préparation</span></p>
+    ${from.length?`<div class="sec"><h2>Déjà annoncé dans le rapport sur la dette</h2><div class="sees">${from.map(l=>`<a class="see" style="--c:${col(RB('finances'))}" ${go(l[1])}><span class="note">Rapport n° 1, ${esc(secLabel({h:l[1],ht:''}).toLowerCase())}</span><strong>${esc(RB('finances').t)}</strong><span>${esc(l[3])}</span></a>`).join('')}</div></div>`:''}
+    <div class="sec"><h2>Être prévenu de sa parution</h2>${subForm('em3')}</div></div><div class="figs"><div class="ill">${art(r.e)}</div></div></div>`}
+  const v=r.v[0],m=DOC_META;
+  return `${noteTop(r)}<div class="nt" style="${vars(r.e)}"><div class="main">
+  <p class="crumb"><a href="#accueil">Les rapports</a> / Rapport n° ${r.n} · version ${v.n} · ${fd(v.d)}</p>
+  <h1>${esc(r.t)}</h1><p class="st">${esc(r.full)}</p>
+  <p class="ld">${esc(m.lead)}</p>
+  <a class="cta" href="#finances-lire"><svg width="34" height="40" viewBox="0 0 34 40" aria-hidden="true"><path d="M3 1h20l8 8v30H3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 14h18M8 20h18M8 26h18M8 32h12" stroke="currentColor" stroke-width="2"/></svg><span><strong>Lire le rapport en ligne</strong> (environ 36 000 mots)</span><span class="rnd">›</span></a>
+  <button class="alt cta2" data-dl>Télécharger le PDF (66 pages)</button> <span class="note" data-dlm></span>
+  <p class="note" style="margin-top:14px">${esc(m.sub)}. La synthèse se lit en un quart d'heure.</p>
+  </div><div class="figs">${m.big.map(b=>`<div><strong>${esc(b[0])}</strong><span>${esc(b[1])}</span></div>`).join('')}</div></div>
+  <section class="band"><div class="in"><div class="body" style="--c:${col(r)}">
+  <div class="sec" style="margin-top:0;border-top:0;padding-top:0"><h2>L'essentiel</h2><div class="ess">${ESS.map(g=>`<section class="eg"><h3>${g.k}</h3><ul>${g.i.map(x=>`<li><a ${go(x[1])}>${esc(x[0])}</a></li>`).join('')}</ul></section>`).join('')}</div></div>
+  <div class="sec"><details class="kfd"><summary><h2 style="display:inline">Tous les chiffres clés</h2></summary><div id="kf" class="kf"><p class="note">Chargement…</p></div></details></div>
+  <div class="sec"><h2>Le plan</h2><ol class="plan" style="list-style:none;padding:0"><li><a ${go('synthese')}>Synthèse</a></li><li><a ${go('introduction')}>Introduction</a></li>${m.parts.map((t,i)=>`<li><a ${go('partie-'+(i+1))}>Partie ${i+1}. ${esc(t)}</a></li>`).join('')}<li><a ${go('conclusion')}>Conclusion</a></li><li><a ${go('glossaire')}>Glossaire</a></li></ol></div>
+  <div class="sec"><h2>Liens avec les autres rapports</h2><div class="sees">${LK.map(l=>{const o=RB(l[2]);return `<a class="see" style="--c:${col(o)}" href="#${o.id}"><span class="note">Depuis la ${esc(secLabel({h:l[1],ht:''}).toLowerCase())} · rapport n° ${o.n}, à paraître</span><strong>${esc(o.t)}</strong><span>${esc(l[3])}</span></a>`}).join('')}</div></div>
+  <div class="sec"><h2>Toutes les versions</h2><div class="scroll"><table class="stack"><thead><tr><th>Version</th><th>Publiée</th><th>Changements</th><th>Fichier</th></tr></thead><tbody>${r.v.map((x,i)=>`<tr><td class="n"><strong>${x.n}</strong>${i===0?' <span class="tag cur">actuelle</span>':''}</td><td class="n">${fd(x.d)}</td><td>${x.ch.map(c=>esc(c[1])).join(' ; ')}</td><td class="n"><a href="#finances" data-dl>PDF</a></td></tr>`).join('')}</tbody></table></div><p class="note">Les versions suivantes s'ajouteront ici à chaque actualisation, et la comparaison entre versions apparaîtra.</p></div>
+  <div class="sec"><h2>Citer ce rapport</h2><p class="cite" id="cit">Politiques en revue, « ${esc(r.full)} », version ${v.n}, ${fd(v.d)}. ${location.origin}${location.pathname}#finances</p><button class="alt" id="cpy">Copier la référence</button></div>
+  <div class="sec"><h2>Suivre ce rapport</h2>${subForm('em2')}</div>
+  </div></div></section>`;
+}
+function fillReport(){loadDoc().then(()=>{const k=document.getElementById('kf');if(!k)return;const d=document.createElement('div');d.innerHTML=DOC;const st=d.querySelector('#synthese-statut');const ul=st&&st.nextElementSibling;const E=document.getElementById('ess');
+if(E&&ul){const lab={"Établi":["Ce qui est établi","e1"],"Débattu":["Ce qui est débattu","e2"],"Dépendant d'hypothèses":["Ce qui dépend d'hypothèses","e3"]};E.innerHTML=[...ul.querySelectorAll('li')].map(li=>{const k=(li.querySelector('strong')?.textContent.trim()||'').replace(/’/g,"'");const t=li.textContent.replace(li.querySelector('strong')?.textContent||'','').replace(/^\s*:\s*/,'');const items=t.split(' ; ').map(x=>x.replace(/\.$/,''));const L=lab[k]||[k,'e1'];return `<div class="${L[1]}"><h3>${esc(L[0])}</h3><ul>${items.map(x=>`<li>${esc(x.charAt(0).toUpperCase()+x.slice(1))}</li>`).join('')}</ul></div>`}).join('')}
+const op=d.querySelector('#synthese-options');const ol=op&&op.nextElementSibling;const O=document.getElementById('opt');
+if(O&&ol){O.innerHTML='<ol class="keys">'+[...ol.querySelectorAll(':scope>li')].map(li=>`<li>${esc(li.querySelector('strong')?.textContent||li.textContent)}</li>`).join('')+'</ol>';const n=ol.nextElementSibling;if(n&&n.tagName==='P')O.innerHTML+=`<p class="note">${esc(n.textContent)}</p>`}
+const bq=d.querySelector('blockquote');if(bq){const t=bq.querySelector('table');k.innerHTML='';if(t){t.querySelector('thead')?.remove();k.appendChild(t)}}}).catch(()=>{const k=document.getElementById('kf');if(k)k.innerHTML='<p class="note">Impossible de charger le rapport.</p>'})}
+
+function readView(){
+  return `<section class="band"><div class="in rd" style="--c:${col(RB('finances'))}">
+  <nav class="toc" aria-label="Sommaire" id="toc"><p class="crumb"><a href="#finances">‹ Fiche du rapport</a></p><p class="note">Chargement du sommaire…</p></nav>
+  <article class="art" id="art"><p class="note">Chargement du rapport…</p></article></div></section>`;
+}
+function fillRead(target){
+  loadDoc().then(html=>{
+    const art=document.getElementById('art');if(!art)return;const r=RB('finances');
+    art.innerHTML=`<p class="crumb">Rapport n° 1 · version ${r.v[0].n} · ${fd(r.v[0].d)} · ${esc(DOC_META.sub)}</p><h1 style="margin-bottom:8px">${esc(r.full)}</h1><p><button class="alt" data-dl>Télécharger le PDF</button> <span class="note" data-dlm></span></p>`+html;
+    LK.forEach(l=>{const h=document.getElementById(l[1]);if(!h)return;let n=h.nextElementSibling;while(n&&!/^H[23]$/.test(n.tagName)&&!n.classList.contains('footnotes'))n=n.nextElementSibling;const o=RB(l[2]);const a=document.createElement('a');a.className='see';a.style.setProperty('--c',col(o));a.href='#'+o.id;a.innerHTML=`<span class="note">Voir aussi · rapport n° ${o.n}, à paraître</span><strong>${esc(o.t)}</strong><span>${esc(l[3])}</span>`;n?n.before(a):art.appendChild(a)});
+    ['synthese','glossaire'].forEach(id=>{const h=document.getElementById(id);if(!h)return;let n=h.nextElementSibling;const d=document.createElement('details'),sm=document.createElement('summary');d.className='fold';h.before(d);sm.appendChild(h);d.appendChild(sm);while(n&&n.tagName!=='H2'&&!n.classList.contains('footnotes')){const x=n.nextElementSibling;d.appendChild(n);n=x}});
+    const hs=[...art.querySelectorAll('h2[id],h3[id]')];let t='<p class="crumb"><a href="#finances">‹ Fiche du rapport</a></p><strong>Sommaire</strong><ol style="list-style:none;padding:0">';
+    hs.forEach(h=>{if(h.tagName==='H2'){t+=`<li><a href="#finances-lire" data-go="${h.id}">${esc(h.id.startsWith('partie-')?'Partie '+h.id.slice(7):h.textContent)}</a>`;const subs=[];let n=h.nextElementSibling;while(n&&n.tagName!=='H2'){if(n.tagName==='H3'&&n.id&&n.id.startsWith('section-'))subs.push(n);n=n.nextElementSibling}t+=subs.length?`<div class="tsub">${subs.map(s=>`<a href="#finances-lire" data-go="${s.id}">${esc(s.textContent.match(/^\d+\.\d+/)[0])} ${esc(s.textContent.replace(/^\d+\.\d+\s*/,'').slice(0,60))}${s.textContent.length>66?'…':''}</a>`).join('')}</div>`:'';t+='</li>'}});
+    document.getElementById('toc').innerHTML=t+'</ol>';
+    if(target)jump(target);
+  }).catch(()=>{const a=document.getElementById('art');if(a)a.innerHTML='<p>Impossible de charger le rapport.</p>'});
+}
+function jump(id){const el=document.getElementById(id);if(!el)return;for(let p=el.closest('details');p;p=p.parentElement.closest('details'))p.open=true;el.scrollIntoView({block:'start'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}
+
+function searchView(){return `<section class="band"><div class="in"><h1>Rechercher dans les rapports</h1>
+  <form class="srch" id="sf2" role="search" style="max-width:640px;margin-top:18px"><label for="q2" style="position:absolute;left:-9999px">Rechercher</label><input id="q2" type="search" value="${esc(sq)}" placeholder="Un mot, une notion, un chiffre…"><button>Chercher</button></form>
+  <p class="note" id="rc">${!LIVE?'La recherche portera sur le texte intégral des rapports dès la parution du premier.':sq?'Recherche…':'Tapez un mot pour chercher dans le texte intégral des rapports parus.'}</p><div class="res" id="rl"></div></div></section>`}
+function fillSearch(){if(!sq||!LIVE)return;loadDoc().then(()=>{const l=hits(sq),f=RB('finances');
+  document.getElementById('rc').textContent=`${l.length} passage${l.length>1?'s':''} pour « ${sq} »`+(l.length>50?', les 50 plus pertinents sont affichés.':'.');
+  document.getElementById('rl').innerHTML=l.slice(0,50).map(p=>`<a class="hit" style="--c:${col(f)}" ${go(p.id)}><span class="note"><span class="sw"></span>${esc(f.t)} · ${esc(secLabel(p))}</span><span>${mark(snip(p,sq),sq)}</span></a>`).join('')})}
+
+function ask(q){return loadDoc().then(()=>{const l=hits(q),seen=new Set(),top=[];for(const p of l){if(seen.has(p.h))continue;seen.add(p.h);top.push(p);if(top.length===3)break}
+  if(!top.length)return '<p class="note">Les rapports parus ne semblent pas traiter cette question.</p>';
+  return `<p><strong>Ce que dit le rapport :</strong></p><ul class="ans">${top.map((p,i)=>`<li>${esc(p.lead)} <a ${go(p.id)}>[${i+1}] ${esc(secLabel(p))}</a></li>`).join('')}</ul><p class="note">Démonstration : les passages sont retrouvés par mots-clés et cités tels quels. Dans le vrai site, une IA rédigerait une réponse à partir de ces seuls passages, en gardant les renvois.</p>`})}
+
+const archives=()=>{const l=R.filter(r=>r.pub).flatMap(r=>r.v.map((v,i)=>({r,v,cur:i===0})));
+  return `<section class="band"><div class="in"><h1>Archives</h1><p class="lede">Toutes les versions publiées, de la plus récente à la plus ancienne. Chaque version garde son adresse et son fichier, pour pouvoir être citée.</p>
+  <div class="scroll" style="margin-top:24px"><table class="stack"><thead><tr><th>Rapport</th><th>Version</th><th>Publiée</th><th>Changements</th><th>Fichier</th></tr></thead><tbody>${l.length?'':'<tr><td colspan="5">Aucune version publiée pour l\'instant.</td></tr>'}${l.map(x=>`<tr style="--c:${col(x.r)}"><td><span class="sw"></span><a href="#${x.r.id}">${esc(x.r.full)}</a></td><td class="n">${x.v.n}${x.cur?' <span class="tag cur">actuelle</span>':''}</td><td class="n">${fd(x.v.d)}</td><td>${x.v.ch.map(c=>esc(c[1])).join(' ; ')}</td><td class="n"><a href="#archives" data-dl>PDF</a></td></tr>`).join('')}</tbody></table></div>
+  <p class="note">${R.filter(r=>!r.pub).length} rapports sont en préparation. Quand il y aura plusieurs versions, cette page proposera des filtres par thème et par année.</p></div></section>`};
+
+const about=()=>`<section class="band"><div class="in prose"><h1>À propos</h1><p class="lede">Politiques en revue publie une série de rapports sur les enjeux qui appellent l'action de l'État, en vue de l'élection présidentielle de 2027. Ils s'adressent à des lecteurs non spécialistes, curieux et exigeants.</p>
+<h2>Ce que cherchent ces rapports</h2><p>Donner des clés de compréhension à partir d'un état des lieux rigoureux, divers et non partisan. Les rapports ne recensent pas les analyses et les propositions pour elles-mêmes : ils expliquent les mécanismes, mesurent les ordres de grandeur et éclairent les choix.</p>
+<h2>Comment ils sont construits</h2><p>Chaque rapport suit le même protocole : repérer les sources, les lire, les analyser, construire le plan, le confronter aux sources, rédiger, puis vérifier. Quelques principes valent partout :</p>
+<ul><li>le texte distingue ce qui est établi, ce qui est débattu et ce qui dépend d'hypothèses ;</li><li>aucun chiffre n'est repris sans avoir été lu à sa source primaire, citée en note avec sa page ;</li><li>les sources couvrent tout le spectre politique, sans faveur ni méfiance de principe ;</li><li>les options sont présentées de la même façon : ce qu'elles supposent, ce qu'elles coûtent et à qui, qui les défend, ce qu'en disent les évaluations.</li></ul>
+<h2>Comment les thèmes ont été choisis</h2><p>Les thèmes croisent les priorités des institutions publiques et internationales et celles exprimées par les Français dans les enquêtes d'opinion. Ils sont organisés en cinq étages, de la contrainte financière commune jusqu'à la capacité de décider, et un rapport de synthèse les met en perspective.</p>
+<h2>Des rapports mis à jour</h2><p>Chaque rapport indique la date d'arrêt de ses données. Il est actualisé quand de nouvelles données paraissent ou que la situation change. La nouvelle version remplace l'ancienne sur la page du rapport, et l'ancienne reste consultable dans les archives.</p>
+<h2>Citer un rapport</h2><p>Citez la version que vous avez lue, par exemple :</p><p class="cite">Politiques en revue, « Titre du rapport », version 1, mois et année de publication.</p></div></section>`;
+
+/* ---- routing and events ---- */
+let sq='',pend=null,last='';
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1))||'accueil';
+  const rd=h==='finances-lire'&&RB('finances').pub,r=rd?RB('finances'):RB(h);
+  const g=pend;pend=null;
+  if(h===last&&g){jump(g);return}
+  last=h;
+  app.innerHTML=rd?readView():r?report(r):h==='archives'?archives():h==='a-propos'?about():h==='recherche'?searchView():home();
+  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.n===(r?'accueil':h)));
+  document.title=r?r.t:'Politiques en revue';
+  window.scrollTo(0,0);
+  if(rd)fillRead(g);else if(r&&r.pub)fillReport();
+  if(h==='recherche')fillSearch();
+}
+app.addEventListener('submit',e=>{e.preventDefault();const f=e.target;
+  if(f.id==='sf'||f.id==='sf2'){sq=f.querySelector('input').value.trim();last='';if(location.hash==='#recherche')route();else location.hash='recherche';return}
+  if(f.id==='af'){const o=document.getElementById('ares');o.innerHTML='<p class="note">Recherche dans les rapports…</p>';ask(document.getElementById('aqq').value).then(h=>o.innerHTML=h);return}
+  if(f.hasAttribute('data-sub'))f.nextElementSibling.textContent='Démonstration : aucun e-mail n\'est enregistré ni envoyé.'});
+app.addEventListener('click',e=>{
+  const g=e.target.closest('[data-go]');if(g){pend=g.dataset.go;if(g.getAttribute('href')===location.hash){e.preventDefault();route()}return}
+  const t=e.target.closest('[data-et]');if(t){openEt=+t.dataset.et;document.getElementById('grid').innerHTML=grid();return}
+  const k=e.target.closest('[data-ask]');if(k){const o=document.getElementById('ares');document.getElementById('aqq').value=k.dataset.ask;o.innerHTML='<p class="note">Recherche dans les rapports…</p>';ask(k.dataset.ask).then(h=>o.innerHTML=h);return}
+  if(e.target.closest('[data-dl]')){e.preventDefault();const f=RB('finances').v[0].pdf,a=document.createElement('a');a.href=f;a.download=f.split('/').pop();document.body.appendChild(a);a.click();a.remove();return}
+  if(e.target.id==='shr'){const u=location.href;navigator.clipboard?.writeText(u).then(()=>e.target.textContent='Lien copié',()=>e.target.textContent='Copie impossible ici');return}
+  if(e.target.id==='cpy'){navigator.clipboard?.writeText(document.getElementById('cit').textContent).then(()=>e.target.textContent='Référence copiée',()=>e.target.textContent='Copie impossible ici');return}
+  const a=e.target.closest('#art a[href^="#"]');
+  if(a){const id=a.getAttribute('href').slice(1);
+    if(a.classList.contains('footnote-ref')){e.preventDefault();const host=a.closest('p,li,td,blockquote')||a.parentElement;const ex=host.nextElementSibling;if(ex&&ex.classList.contains('fnp')&&ex.dataset.f===id){ex.remove();return}document.querySelectorAll('.fnp').forEach(x=>x.remove());const n=document.getElementById(id);if(!n)return;const c=n.cloneNode(true);c.querySelectorAll('.footnote-back').forEach(x=>x.remove());const box=document.createElement('span');box.className='fnp';box.dataset.f=id;box.innerHTML='<strong>Note '+esc(a.textContent)+'.</strong> '+c.innerHTML.replace(/<\/?p>/g,' ');host.after(box);return}
+    if(document.getElementById(id)){e.preventDefault();jump(id)}}
+});
+addEventListener('hashchange',route);
+applyTh();
+route();
+}
+</script>
+</body>
+</html>
