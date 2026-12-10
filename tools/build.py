@@ -36,6 +36,13 @@ a = html.find('id="glossaire"')
 if a > 0:
     html = html[:a] + re.sub(r'\((\d+\.\d+(?:[ ,;et]+\d+\.\d+)*)\)', gl, html[a:])
 html = html.replace('<img ', '<img loading="lazy" ')
+# typographie française : espaces fines insécables dans le texte (hors balises)
+def fr(t):
+    t = re.sub(r'[ \u00a0]([;:!?»])', '\u202f\\1', t)
+    t = re.sub(r'«[ \u00a0]', '«\u202f', t)
+    t = re.sub(r'(\d) (%|€|Md€)', '\\1\u00a0\\2', t)
+    return t
+html = re.sub(r'>([^<]+)<', lambda m: '>' + fr(m.group(1)) + '<', html)
 open(out, 'w', encoding='utf-8').write(html)
 # metadata
 fm = dict(re.findall(r'^(\w+): "(.*)"$', md.split('---')[1], re.M))

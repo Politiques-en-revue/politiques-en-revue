@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Politiques en revue</title>
-<meta name="description" content="Quatorze notes thématiques et une synthèse sur les enjeux qui appellent l'action de l'État en vue des élections de 2027 : un état des lieux rigoureux et non partisan, et les options portées au débat.">
+<meta name="description" content="Des notes qui font le point sur les grands sujets de la campagne de 2027 : ce que l'on sait, ce qui se discute, et les options sur la table.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Source+Sans+3:wght@400;600&family=Archivo:wght@400;600;800;900&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=Source+Sans+3:wght@300;400;600&family=Archivo:wght@400;600;800;900&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
 /* VOICE work: an institution's public publications library, calm and trustworthy
    IDEA a shelf of printed policy reports, each with its own coloured cover and edition number
@@ -108,9 +108,16 @@ footer .in{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-betwee
 .sees .see{margin:0}
 .see:hover{background:var(--pan)}
 .rd{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:48px}
+.rd.wide{grid-template-columns:minmax(0,1fr)}.rd.wide .toc{display:none}
+.tocx{background:none;border:0;color:var(--mut);font:500 12px/1 var(--bf);letter-spacing:.14em;text-transform:uppercase;min-height:0;padding:6px 0;justify-content:flex-start}
+.tocx:hover{color:var(--ink)}
+.tocb{display:none;position:fixed;left:max(1.5vw,10px);bottom:20px;z-index:4;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:0;box-shadow:0 6px 18px -8px rgba(0,0,0,.3);font:500 12px/1 var(--bf);letter-spacing:.14em;text-transform:uppercase;min-height:0;padding:10px 12px;gap:8px}
+.tocb:hover{background:#fff}
+.rd.wide~.tocb,.rd.wide .tocb{display:inline-flex}
 .toc{position:sticky;top:90px;align-self:start;display:grid;gap:10px;font-size:15px}
 .toc ol{margin:0;padding-left:20px}
-.toc li{padding:3px 0}
+.toc li{padding:5px 0;line-height:1.35}
+.tpn{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);margin-bottom:2px}
 .toc .tsub a{padding:2px 0;line-height:1.35}
 .ch{border-top:1px solid var(--rule);margin-top:32px;padding-top:4px}
 .bars{margin:18px 0;padding:14px;background:var(--pan);border-radius:6px;display:grid;gap:6px;font-size:13px}
@@ -148,7 +155,9 @@ mark{background:#f1dfb4;color:inherit;padding:0 2px;border-radius:2px}
 .kf{border:1px solid var(--rule);padding:4px 16px 12px;margin:0}
 .kf table{font-size:15px}
 .kf td:first-child{font-weight:600;width:38%}
-.art{font-size:18px;line-height:1.65}
+.art{font-size:18px;line-height:1.5}
+.art p,.art li,.art dd{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.art .crumb,.art .note,.art .see *{text-align:left}
 .art h2{font-size:28px;margin:56px 0 16px;padding-top:20px;border-top:1px solid var(--rule)}
 .art h3{font-size:21px;margin:36px 0 12px}
 .art img{max-width:100%;height:auto;display:block;margin:20px 0;border:1px solid var(--rule)}
@@ -165,6 +174,77 @@ mark{background:#f1dfb4;color:inherit;padding:0 2px;border-radius:2px}
 .toc a.on{font-weight:700;color:var(--ink)}
 .prepn{background:var(--blue-pale);border:1px solid var(--p2);padding:16px 18px;margin-top:20px}
 .flash{animation:fl 2s ease-out}
+header.srch>.in{display:none}
+.sbar{position:relative;width:100%;flex:1 1 100%}
+#sb input{width:auto;min-width:0}
+.sbar .sin{max-width:1240px;margin:0 auto;padding:12px max(5vw,16px)}
+#sb{display:flex;align-items:center;gap:14px;min-height:44px}
+#sb svg{flex:none;width:20px;height:20px;stroke:var(--sl)}
+#sb input{flex:1;border:0;border-bottom:1px solid transparent;border-radius:0;background:transparent;padding:6px 0;min-height:0;font:300 17px/1.4 var(--bf);color:var(--ink);transition:border-color .2s}
+#sb input:focus{outline:0;border-bottom-color:var(--line)}
+#sb input::placeholder{color:#9a958c}
+#sb input::-webkit-search-cancel-button{display:none}
+#sb .sbx{flex:none;background:none;border:0;color:var(--mut);font:500 12px/1 var(--bf);letter-spacing:.14em;text-transform:uppercase;min-height:0;padding:8px 0;display:flex;gap:8px;align-items:center}
+#sb .sbx:hover{color:var(--ink)}
+#sbr{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line);box-shadow:0 18px 30px -22px rgba(0,0,0,.35);max-height:min(62vh,540px);overflow:auto;padding:8px max(5vw,16px) 18px}
+#sbr:empty{display:none}
+#sbr>*{max-width:1240px;margin-left:auto;margin-right:auto}
+#sbr .hit{display:grid;gap:4px;border:0;border-radius:0;border-bottom:1px solid var(--rule);border-left:2px solid var(--c);padding:12px 16px;margin:0 auto}
+#sbr .hit:hover{background:#fff}
+#sbr .hit>span:last-child{font-family:var(--hf);font-size:17px;line-height:1.45}
+#sbr .note{margin-top:10px}
+#sbr .more{display:block;margin-top:14px;font-weight:600;color:var(--sl);text-decoration:none}
+nav a[aria-expanded="true"]{border-color:var(--line);background:#fff}
+
+.cover-page{position:fixed;inset:0;z-index:20;background:#16302f;color:#f3eee4;display:flex;flex-direction:column;gap:clamp(18px,3.5vh,36px);padding:clamp(24px,5vh,56px) max(5vw,20px) clamp(64px,10vh,110px);will-change:opacity,transform;overflow:hidden}
+.cover-page::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 85% 40%,rgba(211,155,46,.16),transparent 60%),radial-gradient(80% 70% at 0% 100%,rgba(184,80,58,.18),transparent 60%);pointer-events:none}
+.cover-page>*{position:relative}
+.cover-page.gone{visibility:hidden;pointer-events:none}
+.cv-top{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid rgba(243,238,228,.35);padding-bottom:14px}
+.cv-brand{display:flex;align-items:center;gap:12px;font:600 20px/1 var(--hf);margin:0}
+.cv-brand i{width:22px;height:22px;border-radius:50%;background:#f3eee4}
+.cv-kick{margin:0;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:rgba(243,238,228,.7)}
+.cv-main{flex:1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center;min-height:0}
+.cover-page h2{font-size:clamp(44px,6vw,96px);line-height:.98;letter-spacing:-.03em;margin:0;color:#fbf7ef}
+.cv-lede{font-size:clamp(17px,1.35vw,20px);line-height:1.6;color:rgba(243,238,228,.82);margin:clamp(20px,4vh,36px) 0 0;max-width:56ch}
+.cv-qs{height:100%;max-height:68vh;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(transparent,#000 18%,#000 82%,transparent)}
+.cv-qcol{animation:qs 70s linear infinite}
+.cv-qcol p{font:italic clamp(19px,1.7vw,26px)/1.3 var(--hf);margin:0 0 clamp(16px,2.6vh,26px);color:rgba(251,247,239,.9);display:flex;gap:14px;align-items:baseline}
+.cv-qcol p i{flex:none;width:10px;height:10px;border-radius:50%;background:var(--c);transform:translateY(-2px)}
+.cv-qcol p:nth-child(3n+2){color:rgba(251,247,239,.55);padding-left:24px}
+.cv-qcol p:nth-child(3n){color:rgba(251,247,239,.75);padding-left:10px}
+@keyframes qs{to{transform:translateY(-50%)}}
+.cv-cue{position:absolute;left:50%;bottom:clamp(14px,3vh,30px);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(243,238,228,.7)}
+.cv-cue i{width:1px;height:40px;background:linear-gradient(rgba(243,238,228,.8),transparent);animation:cue 2.2s ease-in-out infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+@media(prefers-reduced-motion:reduce){.cv-cue i,.cv-qcol{animation:none}}
+@media(max-width:860px){.cv-main{grid-template-columns:minmax(0,1fr);align-content:center}.cv-qs{display:none}.cv-kick{display:none}}
+.title-page{position:fixed;inset:0;z-index:22;background:#0e1a1a;color:#f3eee4;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:5vh 6vw;will-change:opacity,transform}
+.tp-topo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tp-topo path{fill:none;stroke:#e9dfc9;stroke-width:1;opacity:.16;vector-effect:non-scaling-stroke}
+.tp-topo path.e{stroke:#d6ad62;stroke-width:1.2;opacity:.4}
+.tp-veil{position:absolute;inset:0;background:radial-gradient(36% 34% at 50% 50%,#0e1a1a 25%,rgba(14,26,26,.8) 55%,rgba(14,26,26,0) 100%)}
+.tp-grain{position:absolute;inset:0;opacity:.5;mix-blend-mode:screen;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .4 0 0 0 0 .3 0 0 0 .18 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.title-page>:not(.tp-topo,.tp-veil,.tp-grain){position:relative}
+.tp-cue{position:absolute!important}
+.title-page.gone{visibility:hidden;pointer-events:none}
+.tp-kick{margin:0;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:rgba(243,238,228,.7)}
+.tp-name{font-family:var(--hf);font-weight:500;font-size:clamp(56px,11vw,190px);line-height:.92;letter-spacing:-.035em;margin:clamp(22px,4vh,40px) 0;color:#fbf7ef}
+.tp-dot{display:inline-block;width:.36em;height:.36em;border-radius:50%;background:#d6ad62;margin:0 .14em 0 -.5em;vertical-align:.06em}
+.tp-name em{display:block;font-style:italic;font-weight:400;color:#d6ad62}
+.tp-band{display:flex;gap:6px;width:min(420px,60vw)}
+.tp-band i{flex:1;height:5px;background:var(--c)}
+.tp-sub{margin:clamp(18px,3vh,28px) 0 0;font:italic clamp(17px,1.4vw,21px)/1.4 var(--hf);color:rgba(243,238,228,.8)}
+.tp-cue{position:absolute;left:50%;bottom:clamp(14px,3vh,30px);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(243,238,228,.7)}
+.tp-cue i{width:1px;height:40px;background:linear-gradient(#f3eee4,transparent);animation:cue 2.2s ease-in-out infinite;transform-origin:top}
+@media(prefers-reduced-motion:reduce){.tp-cue i{animation:none}}
+@media(max-height:620px){.tp-cue{display:none}}
+@media(max-width:600px){.tp-name{font-size:19vw}}
+.title-space{height:100vh}
+.cover-space{height:72vh}
+@media(max-height:620px){.cv-cue{display:none}}
+#grid{scroll-snap-align:start;scroll-margin-top:0}
+@media(max-width:600px){#grid{scroll-margin-top:0}}
 .etx{font-size:15px;line-height:1.55;color:var(--mut);margin:0 0 14px;padding-left:16px;border-left:1px solid var(--rule)}
 .intro h1{font-size:clamp(30px,3.6vw,44px)}
 .intro.intro{grid-template-columns:minmax(0,1fr) auto;gap:6px 48px;align-items:end;padding-bottom:20px}
@@ -203,6 +283,7 @@ html,.toc,.scroll,.art .tw{scrollbar-width:thin;scrollbar-color:#c3c9c7 transpar
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:8px}
 .gcol{display:grid;grid-template-rows:auto auto;border-right:1px solid var(--line)}
 .gcol:nth-child(3n){border-right:0}
+.gcol.flip{background:#e8e1d2}.gcol.flip .tile:hover{background:#f1ece2}
 .gcol:nth-child(n+4){border-top:1px solid var(--line)}
 .tile{padding:24px 26px;min-height:300px;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;background:transparent;border:0;color:var(--ink);text-align:left;font:inherit;cursor:pointer;width:100%;border-radius:0}
 .tile:hover{background:#fff}
@@ -263,25 +344,26 @@ html,.toc,.scroll,.art .tw{scrollbar-width:thin;scrollbar-color:#c3c9c7 transpar
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<div class="demo">Site en préparation : les premières notes paraîtront prochainement.</div>
+<div class="demo">Première note parue : les suivantes paraîtront au fil des prochains mois.</div>
 <header><div class="in">
 <a class="logo" href="#accueil"><i></i>Politiques en revue</a>
-<nav><a href="#accueil" data-n="accueil">Les notes</a><a href="#recherche" data-n="recherche">Rechercher</a><a href="#archives" data-n="archives">Archives</a><a href="#a-propos" data-n="a-propos">À propos</a></nav>
-</div></header>
+<nav><a href="#notes" data-n="notes">Les notes</a><a href="#recherche" data-n="recherche">Rechercher</a><a href="#archives" data-n="archives">Archives</a><a href="#a-propos" data-n="a-propos">À propos</a></nav>
+</div><div class="sbar" id="sbar" hidden><div class="sin"><form id="sb" role="search"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><label for="sbq" style="position:absolute;left:-9999px">Rechercher dans les notes</label><input id="sbq" type="search" autocomplete="off" placeholder="Chercher dans les notes : un mot, une notion, un chiffre…"><button type="button" class="sbx" aria-label="Fermer la recherche">fermer <span aria-hidden="true">✕</span></button></form><div id="sbr" aria-live="polite"></div></div></div></header>
 <main id="app"><p class="band">Chargement…</p></main>
 <footer class="band"><div class="in">
 <div><strong style="color:var(--ink)">Politiques en revue</strong><br>Des notes pour comprendre les choix publics avant 2027.</div>
-<div>Contact : à venir<br>Licence des contenus : à définir</div>
+<div>Contact : <a href="mailto:politiques-en-revue@ik.me">politiques-en-revue@ik.me</a><br>Licence des contenus : à définir</div>
 <div><a href="#archives">Toutes les versions</a><br><a href="#a-propos">Méthode et citation</a></div>
 </div></footer>
 <script>
 {
-const ET=[["La contrainte commune","Le cadre financier qui fixe les marges de tous les autres choix."],
-["Les forces de fond","Les tendances lentes : démographie, immigration, travail, productivité, école."],
-["Les défis venus de l'extérieur","Climat, défense et Europe : des défis durables, nés au-delà de nos frontières."],
-["Sécurité, cohésion et biens essentiels","Sécurité, santé, pauvreté, logement, services publics : les attentes du quotidien."],
-["La capacité de décider","Les conditions pour décider et tenir des choix dans la durée."],
-["La synthèse","Les cinq étages reliés, et les points où experts et opinion divergent."]];
+const QS=[[0, "Comment ramener la dette sur une trajectoire soutenable ?"], [1, "Comment financer les retraites quand la population vieillit ?"], [1, "Quelle politique d'immigration et d'intégration ?"], [1, "Comment soutenir le travail et le pouvoir d'achat ?"], [1, "Comment retrouver de la productivité et de l'industrie ?"], [1, "Comment enrayer le recul du niveau scolaire ?"], [2, "Comment réduire nos émissions et nous adapter au climat ?"], [2, "Quel effort de défense, et quelle place en Europe ?"], [3, "Comment rendre la sécurité et la justice plus efficaces ?"], [3, "Comment garantir l'accès aux soins partout ?"], [3, "Comment faire reculer la pauvreté et les inégalités ?"], [3, "Comment rendre le logement accessible ?"], [3, "Comment maintenir les services publics dans tous les territoires ?"], [4, "Comment décider, et tenir ses décisions, sur le long terme ?"]];
+const ET=[["Les comptes publics","Le déficit et la dette, et la marge qu'ils laissent pour tout le reste."],
+["Les tendances lentes","Ce qui change doucement mais sûrement : population, immigration, travail, productivité, école."],
+["Les défis venus de l'extérieur","Climat, défense, Europe : des questions qui ne dépendent pas que de nous."],
+["La vie de tous les jours","Sécurité, santé, pauvreté, logement, services publics."],
+["Décider, et s'y tenir","Pourquoi il est si difficile de décider pour le long terme, et ce qui pourrait aider."],
+["Vue d'ensemble","Les notes mises bout à bout : ce qui fait consensus, et ce qui divise."]];
 const K='#1d1d1d',SW='stroke="'+K+'" stroke-width="1.6" fill="none"';
 const hat=(x,y,w,h,g)=>{let o='';for(let i=-h;i<w;i+=g)o+=`<line x1="${x+Math.max(i,0)}" y1="${y+Math.max(-i,0)}" x2="${x+Math.min(i+h,w)}" y2="${y+Math.min(h,w-i)}" stroke="${K}" stroke-width="1.2"/>`;return o};
 const TH={
@@ -318,10 +400,24 @@ function applyTh(){const t=TH[th],st=document.documentElement.style;document.doc
   const pk=document.getElementById('thp');if(pk)pk.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.th===th)));const d=document.getElementById('thd');if(d)d.textContent=t.desc;}
 let openEt=-1;
 /* Contenu de la fiche de la note publiée : à remplir à la parution. */
-const ESS=[];
-const DOC_META={big:[],sub:"",lead:"",keys:[],parts:[]};
+const ESS=[
+{k:"Constats",i:[
+["Un déficit et une dette parmi les plus élevés de la zone euro.","synthese-1"],
+["La charge d'intérêts double d'ici 2030 : la dette grossit d'elle-même.","synthese-3"],
+["Stabiliser la dette demande un effort d'environ 100 milliards d'euros par an.","synthese-4"]]},
+{k:"En débat",i:[
+["D'où vient le déficit : baisses d'impôts ou hausse de la dépense ?","synthese-2"],
+["À quel rythme corriger, sans casser l'activité ?","synthese-4"],
+["Qui doit supporter l'effort ?","synthese-6"]]},
+{k:"Options solides",i:[
+["Engager l'effort dès 2027 et le tenir plusieurs années.","synthese-options"],
+["Privilégier les leviers qui pèsent le moins sur la croissance.","synthese-options"],
+["Renforcer le contrôle indépendant des prévisions.","synthese-options"]]}];
+const DOC_META={big:[["116 %","du PIB : la dette publique fin 2025, contre environ 90 % dans la zone euro"],["5,1 %","du PIB : le déficit public en 2025, soit environ 150 milliards d'euros"],["100 à 125 Md€","par an : l'effort nécessaire pour stabiliser la dette, atteint par étapes"]],sub:"Données arrêtées au 6 décembre 2026",lead:"La France doit réduire un déficit de fond au moment où la remontée des taux d'intérêt alourdit la charge de sa dette : l'effort nécessaire est connu à un quart près, mais il reste à le répartir, puis à le tenir au-delà d'un mandat.",
+keys:["Le déficit et la dette de la France sont parmi les plus élevés de la zone euro, et ils s'écartent de ceux de ses voisins","Le déficit est structurel : la dépense a monté à chaque crise sans redescendre, puis les impôts ont baissé sans que la dépense suive","Avec des taux supérieurs à la croissance, la dette grossit d'elle-même : le risque n'est pas la faillite, mais un redressement imposé","Stabiliser la dette demande d'améliorer les comptes d'environ 100 milliards d'euros par an ; le désaccord porte sur le rythme","Aucun levier ne suffit seul pour stabiliser la dette, mais retraites, TVA, CSG et niches fiscales sont les plus puissants","Répartir l'effort revient à choisir qui le supportera, et les candidats proposent des plans de redressement opposés","Les lois de programmation ont échoué faute de contrainte ; une trajectoire ne tient qu'adossée à des règles et à un contrôle indépendant"],
+parts:["La France a l'un des déficits publics les plus élevés de la zone euro, et sa dette rapportée au PIB monte plus vite que celle de ses voisins","Le déficit est structurel : la dépense a monté à chaque crise sans redescendre, puis les impôts ont baissé sans que la dépense suive","Avec des taux supérieurs à la croissance, la charge d'intérêts double et la dette grossit d'elle-même : le risque est un redressement imposé, non une faillite","Stabiliser la dette demande d'améliorer les comptes d'environ 100 milliards d'euros par an ; le désaccord porte sur le rythme","Aucun levier ne suffit seul pour stabiliser la dette, mais retraites, TVA, CSG et niches fiscales sont les plus puissants","Répartir l'effort entre économies et hausses d'impôts revient à choisir les catégories de la population qui le supporteront, et les candidats proposent des plans de redressement opposés","Les lois de programmation ont échoué faute de contrainte ; une trajectoire ne tient qu'adossée à des règles et à un contrôle indépendant"]};
 const R=[
-["finances",1,"Les finances publiques et la dette","Le niveau du déficit et de la dette, ce qui les a fait monter, l'effort nécessaire pour les stabiliser et les façons de le répartir.",0],
+["finances",1,"Les finances publiques et la dette",0,"Le niveau du déficit et de la dette, ce qui les a fait monter, l'effort nécessaire pour les stabiliser et les façons de le répartir.","pub","La dette publique française : mesurer l'effort, comprendre les choix"],
 ["demographie",2,"La démographie et le vieillissement","Natalité, retraites et grand âge : ce que les évolutions de la population imposent aux finances publiques et aux politiques sociales.",1],
 ["immigration",3,"L'immigration et l'intégration","Flux migratoires, asile, accès à l'emploi et intégration, traités comme une politique publique à part entière.",1],
 ["travail",4,"Le travail, les revenus et le pouvoir d'achat","Emploi des jeunes et des seniors, coût du travail, salaires et pouvoir d'achat.",1],
@@ -335,20 +431,34 @@ const R=[
 ["logement",12,"Le logement","Coût du logement, construction, aides publiques, et effets sur l'emploi, la natalité et le climat.",3],
 ["territoires",13,"Les territoires et les services publics","Accès aux services publics, fractures territoriales et situation des outre-mer.",3],
 ["democratie",14,"La démocratie et la gouvernance du long terme","Confiance dans les institutions, capacité à décider sur le long terme et lien social.",4],
-["synthese","S","La note de synthèse","Les quatorze notes thématiques mises en perspective, avec les points où experts et opinion divergent.",5]
-].map(a=>a[5]==='pub'?{id:a[0],n:a[1],t:a[2],e:a[3],d:a[4],pub:true,full:a[2],file:'notes/dette-v1.html',v:[{n:'1',d:'2026-12',pdf:'pdf/politiques-en-revue_dette-publique_v1.pdf',ch:[["+","Première version"]]}]}:{id:a[0],n:a[1],t:a[2],d:a[3],e:a[4],pub:false,v:[]});
+["synthese","S","La note de synthèse","Les notes reliées entre elles, avec ce qui fait consensus et ce qui divise.",5]
+].map(a=>a[5]==='pub'?{id:a[0],n:a[1],t:a[2],e:a[3],d:a[4],pub:true,full:a[6]||a[2],file:'notes/dette-v1.html',v:[{n:'1',d:'2026-12',pdf:'pdf/politiques-en-revue_dette-publique_v1.pdf',ch:[["+","Première version"]]}]}:{id:a[0],n:a[1],t:a[2],d:a[3],e:a[4],pub:false,v:[]});
 const RB=id=>R.find(r=>r.id===id);
 const LIVE=R.some(r=>r.pub);
 /* Liens entre notes : [partie, section, note cible, phrase]. À remplir à la parution. */
-const LK=[];
+const LK=[["partie-4","section-4-2","defense","La hausse des dépenses militaires, qui alourdit l'effort à fournir, sera analysée dans la note sur la défense et l'Europe."],
+["partie-5","section-5-2","demographie","Les retraites, premier levier d'économies, seront traitées en détail dans la note sur la démographie et le vieillissement."],
+["partie-6","partie-6","pauvrete","La note sur la pauvreté et les inégalités détaillera qui supporte l'effort, selon le niveau de revenu et de patrimoine."],
+["partie-7","section-7-3","territoires","Les ressources des collectivités locales seront étudiées dans la note sur les territoires et les services publics."],
+["partie-7","partie-7","democratie","La capacité à tenir une trajectoire sur plusieurs mandats est au cœur de la note sur la démocratie et la gouvernance du long terme."]];
 const M=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
 const fd=s=>{const p=s.split('-').map(Number);return (p[2]?p[2]+(p[2]===1?'er ':' '):'')+M[p[1]-1]+' '+p[0]};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const nz=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 const app=document.getElementById('app');
 const cover=r=>`<div class="cover${r.pub?'':' prep'}" style="--c:${col(r)}"><span class="no">${r.n==='S'?'Synthèse':'Note n° '+r.n}</span><span class="ti">${esc(r.t)}</span><span class="ed">${r.pub?'Version '+r.v[0].n+' · '+fd(r.v[0].d):'En préparation'}</span></div>`;
+/* page-titre : courbes de niveau tracées une fois, cinq d'entre elles aux couleurs des étages */
+function topo(){const W=1600,H=1000,cx=820,cy=520,P=[];let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+  const ph=[...Array(6)].map(()=>rnd()*6.28);
+  for(let k=1;k<=34;k++){const r0=34*k+18,pts=[];
+    for(let j=0;j<=180;j++){const t=j/180*Math.PI*2;
+      const r=r0*(1+.10*Math.sin(2*t+ph[0]+k*.05)+.07*Math.sin(3*t+ph[1]-k*.04)+.04*Math.sin(5*t+ph[2]+k*.09))+14*Math.sin(t*4+ph[3]+k*.3);
+      pts.push((cx+r*Math.cos(t)*1.35).toFixed(1)+','+(cy+r*Math.sin(t)).toFixed(1))}
+    const e=k%5===0?1:-1;
+    P.push(`<path${e>=0?' class="e"':''} d="M${pts.join('L')}Z"/>`)}
+  return `<svg class="tp-topo" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${P.join('')}</svg>`}
 const card=r=>`<a class="cv" href="#${r.id}">${cover(r)}</a>`;
-const subForm=id=>`<p class="note">L'abonnement par e-mail ouvrira avec la parution de la première note.</p>`;
+const subForm=id=>`<p class="note">L'abonnement par e-mail n'est pas encore ouvert. En attendant, vous pouvez écrire à <a href="mailto:politiques-en-revue@ik.me">politiques-en-revue@ik.me</a>.</p>`;
 const sym={"+":["p","+"],"~":["u","↻"],"−":["m","−"]};
 const chg=l=>`<ul class="chg">${l.map(([k,t])=>`<li><b class="${sym[k][0]}">${sym[k][1]}</b><span>${esc(t)}</span></li>`).join('')}</ul>`;
 
@@ -382,9 +492,7 @@ const go=id=>`href="#finances-lire" data-go="${id}"`;
 
 /* ---- views ---- */
 function home(){
-  return `<section class="band" style="padding-bottom:0"><div class="in">
-  <div class="intro"><h1>Comprendre les grands choix publics avant 2027</h1><p class="lede">Quatorze notes thématiques et une synthèse sur les enjeux qui appellent l'action de l'État en vue des élections de 2027. Chacune dresse un état des lieux rigoureux et non partisan et présente les options portées au débat. Elles sont rangées en cinq étages, de la contrainte financière, qui pèse sur tous les autres choix, jusqu'à la capacité de l'État à décider et à tenir ses décisions dans la durée.</p>
-  <div class="side">${LIVE?`<form class="srch" id="sf" role="search"><label for="q" style="position:absolute;left:-9999px">Rechercher</label><input id="q" type="search" placeholder="Chercher dans les notes : niches fiscales, taux…"><button>Chercher</button></form>`:''}</div></div></div></section>
+  return `<div class="title-page" id="tpage">${topo()}<div class="tp-veil"></div><div class="tp-grain"></div><p class="tp-kick">Notes thématiques · 2027</p><h1 class="tp-name"><span class="tp-dot" aria-hidden="true"></span>Politiques<em>en revue</em></h1><p class="tp-sub">Comprendre avant de choisir</p><div class="tp-cue" aria-hidden="true"><i></i></div></div><div class="title-space" id="tsp" aria-hidden="true"></div><div class="cover-page" id="cover"><div class="cv-top"><p class="cv-brand"><i></i>Politiques en revue</p><p class="cv-kick">Notes thématiques · Élection présidentielle de 2027</p></div><div class="cv-main"><div class="cv-text"><h2>Les grands sujets de 2027, un par un</h2><p class="cv-lede">Dette, retraites, école, climat, santé, logement… Une série de notes fait le point sur les sujets qui reviendront dans la campagne de 2027 : ce que l'on sait, ce qui se discute, et les options sur la table, sans prendre parti. Elles sont rangées en cinq étages, en commençant par les comptes publics, qui pèsent sur tout le reste.</p></div><div class="cv-qs" aria-hidden="true"><div class="cv-qcol">${[...QS,...QS].map(([k,q])=>`<p style="--c:${TH.a.col[k][0]}"><i></i>${esc(q)}</p>`).join('')}</div></div></div><div class="cv-cue" aria-hidden="true"><span>Les notes</span><i></i></div></div><div class="cover-space" aria-hidden="true"></div>
   <div class="grid" id="grid">${grid()}</div>
   ${LIVE?`<section class="band qa"><div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px 48px;align-items:start">
   <div><h2>Poser une question aux notes</h2><p>Posez une question en langage courant. La réponse s'appuie uniquement sur le texte des notes parues et renvoie aux passages utilisés.</p>
@@ -393,28 +501,28 @@ function home(){
   </div></section>`:''}
   <section class="band"><div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px">
   <div><h2>Comment lire ces notes</h2><p>Chaque note s'ouvre sur une synthèse de quelques pages, puis monte progressivement en précision. Les titres énoncent la conclusion de chaque partie, chaque chiffre renvoie à sa source, et un glossaire définit les termes techniques.</p><p><a href="#a-propos">La méthode en détail</a></p></div>
-  <div><h2>Être prévenu</h2><p>Abonnez-vous pour recevoir un court message à la parution d'une note ou d'une nouvelle version, avec ce qui a changé.</p>${subForm('em1')}</div>
+  <div><h2>Être prévenu</h2><p>Bientôt, un court message à la parution de chaque note ou nouvelle version, avec ce qui a changé.</p>${subForm('em1')}</div>
   </div></section>`;
 }
 function grid(){
   return ET.map((e,i)=>{const rs=R.filter(r=>r.e===i),np=rs.filter(r=>r.pub).length;
     if(openEt===i)return `<div class="gcol" style="${vars(i)}"><div class="open"><div class="oh"><div><span class="lab"><i class="o"></i>${i<5?'Étage '+(i+1):'Synthèse'}</span><button data-et="-1" aria-label="Refermer">‹</button></div><h2>${esc(e[0])}</h2></div>${rs.map(r=>`<a class="row${r.pub?' pub':''}" href="#${r.id}"><span>${r.n!=='S'?r.n+'. ':''}${esc(r.t)}</span>${r.pub?'<span class="rnd" style="width:34px;height:34px;font-size:16px">›</span>':'<span class="pill">En préparation</span>'}</a>`).join('')}</div></div>`;
-    return `<div class="gcol${i%2?' flip':''}" style="${vars(i)}"><button class="tile" data-et="${i}" aria-expanded="false"><span class="lab"><i></i>${i<5?'Étage '+(i+1):'Synthèse'}</span><h2>${esc(e[0])}</h2><span class="tdesc">${esc(e[1])}</span><span class="cnt">${rs.length} note${rs.length>1?'s':''}${np?` · ${np} parue${np>1?'s':''}`:''}<span class="rnd">›</span></span></button><div class="ill">${art(i)}</div></div>`}).join('');
+    return `<div class="gcol${i%2?' flip':''}" style="${vars(i)}"><button class="tile" data-et="${i}" aria-expanded="false"><span class="lab"><i></i>${i<5?'Étage '+(i+1):'Synthèse'}</span><h2>${esc(e[0])}</h2><span class="tdesc">${esc(e[1])}</span><span class="cnt">${rs.length} note${rs.length>1?'s':''} prévue${rs.length>1?'s':''} · ${np} parue${np>1?'s':''}<span class="rnd">›</span></span></button><div class="ill">${art(i)}</div></div>`}).join('');
 }
 
 function noteTop(r){return `<div class="note-top" style="${vars(r.e)}"><span class="lab"><i></i>${r.e<5?'Étage '+(r.e+1)+' · ':''}${esc(ET[r.e][0])}</span><button id="shr">Partager ↗</button></div>`}
 function report(r){
   if(!r.pub){const from=RB('finances').pub?LK.filter(l=>l[2]===r.id):[];
-    return `${noteTop(r)}<div class="nt" style="${vars(r.e)}"><div class="main"><p class="crumb"><a href="#accueil">Les notes</a> / ${r.n==='S'?'Synthèse':'Note n° '+r.n}</p><h1>${esc(r.t)}</h1><p class="ld">${esc(r.d)}</p><p style="margin-top:20px"><span class="pill">En préparation</span></p>
+    return `${noteTop(r)}<div class="nt" style="${vars(r.e)}"><div class="main"><p class="crumb"><a href="#notes">Les notes</a> / ${r.n==='S'?'Synthèse':'Note n° '+r.n}</p><h1>${esc(r.t)}</h1><p class="ld">${esc(r.d)}</p><p style="margin-top:20px"><span class="pill">En préparation</span></p>
     ${from.length?`<div class="sec"><h2>Déjà annoncé dans la note sur la dette</h2><div class="sees">${from.map(l=>`<a class="see" style="--c:${col(RB('finances'))}" ${go(l[1])}><span class="note">Note n° 1, ${esc(secLabel({h:l[1],ht:''}).toLowerCase())}</span><strong>${esc(RB('finances').t)}</strong><span>${esc(l[3])}</span></a>`).join('')}</div></div>`:''}
     <div class="sec"><h2>Être prévenu de sa parution</h2>${subForm('em3')}</div></div><div class="figs"><div class="ill">${art(r.e)}</div></div></div>`}
   const v=r.v[0],m=DOC_META;
   return `${noteTop(r)}<div class="nt" style="${vars(r.e)}"><div class="main">
-  <p class="crumb"><a href="#accueil">Les notes</a> / Note n° ${r.n} · version ${v.n} · ${fd(v.d)}</p>
+  <p class="crumb"><a href="#notes">Les notes</a> / Note n° ${r.n} · version ${v.n} · ${fd(v.d)}</p>
   <h1>${esc(r.t)}</h1><p class="st">${esc(r.full)}</p>
   <p class="ld">${esc(m.lead)}</p>
-  <a class="cta" href="#finances-lire"><svg width="34" height="40" viewBox="0 0 34 40" aria-hidden="true"><path d="M3 1h20l8 8v30H3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 14h18M8 20h18M8 26h18M8 32h12" stroke="currentColor" stroke-width="2"/></svg><span><strong>Lire la note en ligne</strong> (environ 36 000 mots)</span><span class="rnd">›</span></a>
-  <button class="alt cta2" data-dl>Télécharger le PDF (66 pages)</button> <span class="note" data-dlm></span>
+  <a class="cta" href="#finances-lire"><svg width="34" height="40" viewBox="0 0 34 40" aria-hidden="true"><path d="M3 1h20l8 8v30H3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 14h18M8 20h18M8 26h18M8 32h12" stroke="currentColor" stroke-width="2"/></svg><span><strong>Lire la note en ligne</strong> (environ 37 500 mots)</span><span class="rnd">›</span></a>
+  <button class="alt cta2" data-dl>Télécharger le PDF (65 pages)</button> <span class="note" data-dlm></span>
   <p class="note" style="margin-top:14px">${esc(m.sub)}. La synthèse se lit en un quart d'heure.</p>
   </div><div class="figs">${m.big.map(b=>`<div><strong>${esc(b[0])}</strong><span>${esc(b[1])}</span></div>`).join('')}</div></div>
   <section class="band"><div class="in"><div class="body" style="--c:${col(r)}">
@@ -433,10 +541,11 @@ const op=d.querySelector('#synthese-options');const ol=op&&op.nextElementSibling
 if(O&&ol){O.innerHTML='<ol class="keys">'+[...ol.querySelectorAll(':scope>li')].map(li=>`<li>${esc(li.querySelector('strong')?.textContent||li.textContent)}</li>`).join('')+'</ol>';const n=ol.nextElementSibling;if(n&&n.tagName==='P')O.innerHTML+=`<p class="note">${esc(n.textContent)}</p>`}
 const bq=d.querySelector('blockquote');if(bq){const t=bq.querySelector('table');k.innerHTML='';if(t){t.querySelector('thead')?.remove();k.appendChild(t)}}}).catch(()=>{const k=document.getElementById('kf');if(k)k.innerHTML='<p class="note">Impossible de charger la note.</p>'})}
 
+let tocHid=false;
 function readView(){
-  return `<section class="band"><div class="in rd" style="--c:${col(RB('finances'))}">
+  return `<section class="band"><div class="in rd${tocHid?' wide':''}" style="--c:${col(RB('finances'))}">
   <nav class="toc" aria-label="Sommaire" id="toc"><p class="crumb"><a href="#finances">‹ Fiche de la note</a></p><p class="note">Chargement du sommaire…</p></nav>
-  <article class="art" id="art"><p class="note">Chargement de la note…</p></article></div></section>`;
+  <article class="art" id="art"><p class="note">Chargement de la note…</p></article><button class="tocb" data-toc="1" aria-label="Afficher le sommaire"><span aria-hidden="true">☰</span> Sommaire</button></div></section>`;
 }
 function fillRead(target){
   loadDoc().then(html=>{
@@ -444,8 +553,8 @@ function fillRead(target){
     art.innerHTML=`<p class="crumb">Note n° 1 · version ${r.v[0].n} · ${fd(r.v[0].d)} · ${esc(DOC_META.sub)}</p><h1 style="margin-bottom:8px">${esc(r.full)}</h1><p><button class="alt" data-dl>Télécharger le PDF</button> <span class="note" data-dlm></span></p>`+html;
     LK.forEach(l=>{const h=document.getElementById(l[1]);if(!h)return;let n=h.nextElementSibling;while(n&&!/^H[23]$/.test(n.tagName)&&!n.classList.contains('footnotes'))n=n.nextElementSibling;const o=RB(l[2]);const a=document.createElement('a');a.className='see';a.style.setProperty('--c',col(o));a.href='#'+o.id;a.innerHTML=`<span class="note">Voir aussi · note n° ${o.n}, à paraître</span><strong>${esc(o.t)}</strong><span>${esc(l[3])}</span>`;n?n.before(a):art.appendChild(a)});
     ['synthese','glossaire'].forEach(id=>{const h=document.getElementById(id);if(!h)return;let n=h.nextElementSibling;const d=document.createElement('details'),sm=document.createElement('summary');d.className='fold';h.before(d);sm.appendChild(h);d.appendChild(sm);while(n&&n.tagName!=='H2'&&!n.classList.contains('footnotes')){const x=n.nextElementSibling;d.appendChild(n);n=x}});
-    const hs=[...art.querySelectorAll('h2[id],h3[id]')];let t='<p class="crumb"><a href="#finances">‹ Fiche de la note</a></p><strong>Sommaire</strong><ol style="list-style:none;padding:0">';
-    hs.forEach(h=>{if(h.tagName==='H2'){t+=`<li><a href="#finances-lire" data-go="${h.id}">${esc(h.id.startsWith('partie-')?'Partie '+h.id.slice(7):h.textContent)}</a>`;const subs=[];let n=h.nextElementSibling;while(n&&n.tagName!=='H2'){if(n.tagName==='H3'&&n.id&&n.id.startsWith('section-'))subs.push(n);n=n.nextElementSibling}t+=subs.length?`<div class="tsub">${subs.map(s=>`<a href="#finances-lire" data-go="${s.id}">${esc(s.textContent.match(/^\d+\.\d+/)[0])} ${esc(s.textContent.replace(/^\d+\.\d+\s*/,'').slice(0,60))}${s.textContent.length>66?'…':''}</a>`).join('')}</div>`:'';t+='</li>'}});
+    const hs=[...art.querySelectorAll('h2[id],h3[id]')];let t='<p class="crumb"><a href="#finances">‹ Fiche de la note</a></p><button class="tocx" data-toc="0">‹ Masquer le sommaire</button><strong>Sommaire</strong><ol style="list-style:none;padding:0">';
+    hs.forEach(h=>{if(h.tagName==='H2'){t+=`<li><a href="#finances-lire" data-go="${h.id}">${h.id.startsWith('partie-')?`<span class="tpn">Partie ${h.id.slice(7)}</span>${esc(h.textContent.replace(/^Partie\s*\d+\.\s*/,''))}`:esc(h.textContent)}</a>`;const subs=[];let n=h.nextElementSibling;while(n&&n.tagName!=='H2'){if(n.tagName==='H3'&&n.id&&n.id.startsWith('section-'))subs.push(n);n=n.nextElementSibling}t+=subs.length?`<div class="tsub">${subs.map(s=>`<a href="#finances-lire" data-go="${s.id}">${esc(s.textContent.match(/^\d+\.\d+/)[0])} ${esc(s.textContent.replace(/^\d+\.\d+\s*/,'').slice(0,60))}${s.textContent.length>66?'…':''}</a>`).join('')}</div>`:'';t+='</li>'}});
     document.getElementById('toc').innerHTML=t+'</ol>';
     if(target)jump(target);
   }).catch(()=>{const a=document.getElementById('art');if(a)a.innerHTML='<p>Impossible de charger la note.</p>'});
@@ -468,26 +577,29 @@ const archives=()=>{const l=R.filter(r=>r.pub).flatMap(r=>r.v.map((v,i)=>({r,v,c
   <div class="scroll" style="margin-top:24px"><table class="stack"><thead><tr><th>Note</th><th>Version</th><th>Publiée</th><th>Changements</th><th>Fichier</th></tr></thead><tbody>${l.length?'':'<tr><td colspan="5">Aucune version publiée pour l\'instant.</td></tr>'}${l.map(x=>`<tr style="--c:${col(x.r)}"><td><span class="sw"></span><a href="#${x.r.id}">${esc(x.r.full)}</a></td><td class="n">${x.v.n}${x.cur?' <span class="tag cur">actuelle</span>':''}</td><td class="n">${fd(x.v.d)}</td><td>${x.v.ch.map(c=>esc(c[1])).join(' ; ')}</td><td class="n"><a href="#archives" data-dl>PDF</a></td></tr>`).join('')}</tbody></table></div>
   <p class="note">${R.filter(r=>!r.pub).length} notes sont en préparation. Quand il y aura plusieurs versions, cette page proposera des filtres par thème et par année.</p></div></section>`};
 
-const about=()=>`<section class="band"><div class="in prose"><h1>À propos</h1><p class="lede">Politiques en revue publie une série de notes thématiques sur les enjeux qui appellent l'action de l'État, en vue de l'élection présidentielle de 2027. Elles s'adressent à des lecteurs non spécialistes, curieux et exigeants.</p>
-<h2>Ce que cherchent ces notes</h2><p>Donner des clés de compréhension à partir d'un état des lieux rigoureux, divers et non partisan. Les notes ne recensent pas les analyses et les propositions pour elles-mêmes : elles expliquent les mécanismes, mesurent les ordres de grandeur et éclairent les choix.</p>
-<h2>Comment elles sont construites</h2><p>Chaque note suit le même protocole : repérer les sources, les lire, les analyser, construire le plan, le confronter aux sources, rédiger, puis vérifier. Quelques principes valent partout :</p>
+const about=()=>`<section class="band"><div class="in prose"><h1>À propos</h1><p class="lede">Politiques en revue propose une série de notes sur les grands sujets de politique publique, à l'approche de l'élection présidentielle de 2027. Elles sont écrites pour des lecteurs curieux, sans connaissances particulières.</p>
+<h2>Pourquoi ces notes</h2><p>Pour juger les programmes, il faut une vue d'ensemble. Or le débat part souvent d'un seul diagnostic, et chacun retient les études qui vont dans son sens. Ces notes essaient de poser un état des lieux commun : comment les choses fonctionnent, les ordres de grandeur, les analyses en présence et les options sur la table, sans trancher à la place du lecteur.</p>
+<h2>Qui les écrit</h2><p>Derrière le site, il y a une seule personne, qui travaille dans la recherche et la fonction publique. Elle n'est pas spécialiste des politiques publiques, n'est engagée auprès d'aucun parti, d'aucune campagne ni d'aucun syndicat, et ne reçoit aucun financement.</p>
+<p>Les notes sont écrites avec Claude, une intelligence artificielle conçue par Anthropic. Claude lit les sources, en tire les analyses, rédige et vérifie les chiffres. L'auteur fixe le cap, discute chaque étape, relit, et repère ce qui serait partial, mal construit ou oublié. Le plan et les règles de travail ont été mis au point à deux, note après note. Ce partage sert la neutralité : l'IA peut lire beaucoup de sources de tous bords en leur appliquant les mêmes règles, et le regard de l'auteur veille à l'équilibre d'ensemble.</p>
+<h2>Les règles suivies</h2>
 <ul><li>le texte distingue ce qui est établi, ce qui est débattu et ce qui dépend d'hypothèses ;</li><li>aucun chiffre n'est repris sans avoir été lu à sa source primaire, citée en note avec sa page ;</li><li>les sources couvrent tout le spectre politique, sans faveur ni méfiance de principe ;</li><li>les options sont présentées de la même façon : ce qu'elles supposent, ce qu'elles coûtent et à qui, qui les défend, ce qu'en disent les évaluations.</li></ul>
-<h2>Comment les thèmes ont été choisis</h2><p>Les thèmes croisent les priorités des institutions publiques et internationales et celles exprimées par les Français dans les enquêtes d'opinion. Ils sont organisés en cinq étages, de la contrainte financière commune jusqu'à la capacité de décider, et une note de synthèse les met en perspective.</p>
-<h2>Des notes mises à jour</h2><p>Chaque note indique la date d'arrêt de ses données. Elle est actualisée quand de nouvelles données paraissent ou que la situation change. La nouvelle version remplace l'ancienne sur la page de la note, et l'ancienne reste consultable dans les archives.</p>
+<h2>Les limites, et votre aide</h2><p>L'auteur ne peut pas contrôler lui-même chaque chiffre, et les notes n'ont pas d'autre relecteur que lui. Une erreur, un oubli, une source qui manque, un passage qui penche d'un côté ? Écrivez à <a href="mailto:politiques-en-revue@ik.me">politiques-en-revue@ik.me</a>. Vous pouvez aussi écrire simplement pour poser une question. Les corrections sont reprises dans la version suivante de la note et listées dans les archives.</p>
+<h2>Le choix des thèmes</h2><p>Les thèmes croisent les priorités des institutions publiques et internationales et celles exprimées par les Français dans les enquêtes d'opinion. Ils sont rangés en cinq étages, des comptes publics jusqu'à la façon dont on décide, et une note de synthèse les relie.</p>
+<h2>Des notes mises à jour</h2><p>Chaque note indique la date d'arrêt de ses données. Elle est actualisée quand de nouvelles données paraissent ou que la situation change. Les anciennes versions restent consultables dans les archives.</p>
 <h2>Citer une note</h2><p>Citez la version que vous avez lue, par exemple :</p><p class="cite">Politiques en revue, « Titre de la note », version 1, mois et année de publication.</p></div></section>`;
 
 /* ---- routing and events ---- */
 let sq='',pend=null,last='';
 function route(){
-  const h=decodeURIComponent(location.hash.slice(1))||'accueil';
+  const h0=decodeURIComponent(location.hash.slice(1))||'accueil',h=h0==='notes'?'accueil':h0;
   const rd=h==='finances-lire'&&RB('finances').pub,r=rd?RB('finances'):RB(h);
   const g=pend;pend=null;
-  if(h===last&&g){jump(g);return}
-  last=h;
+  if(h0===last&&g){jump(g);return}
+  last=h0;
   app.innerHTML=rd?readView():r?report(r):h==='archives'?archives():h==='a-propos'?about():h==='recherche'?searchView():home();
-  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.n===(r?'accueil':h)));
+  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.n===(r||h0==='notes'?'notes':h)));
   document.title=r?r.t:'Politiques en revue';
-  window.scrollTo(0,0);
+  window.scrollTo(0,0);if(h0==='notes'){const gr=document.getElementById('grid');if(gr)gr.scrollIntoView()}fade();
   if(rd)fillRead(g);else if(r&&r.pub)fillReport();
   if(h==='recherche')fillSearch();
 }
@@ -495,7 +607,50 @@ app.addEventListener('submit',e=>{e.preventDefault();const f=e.target;
   if(f.id==='sf'||f.id==='sf2'){sq=f.querySelector('input').value.trim();last='';if(location.hash==='#recherche')route();else location.hash='recherche';return}
   if(f.id==='af'){const o=document.getElementById('ares');o.innerHTML='<p class="note">Recherche dans les notes…</p>';ask(document.getElementById('aqq').value).then(h=>o.innerHTML=h);return}
   if(f.hasAttribute('data-sub'))f.nextElementSibling.textContent='Démonstration : aucun e-mail n\'est enregistré ni envoyé.'});
+/* accueil : défilement cranté (ouverture, puis chaque rangée de la grille) ; il se verrouille un instant à chaque cran */
+let lockUntil=0,lastY=0,dir=1,snapT=0;
+const cov=()=>document.getElementById('cover');
+const hdrH=()=>{const h=document.querySelector('header');return getComputedStyle(h).position==='sticky'?h.offsetHeight:0};
+const tH=()=>{const e=document.getElementById('tsp');return e?e.offsetHeight:0};
+function points(){const hh=hdrH(),t=[0,tH()];document.querySelectorAll('#grid>.gcol').forEach(g=>{const y=Math.round(scrollY+g.getBoundingClientRect().top-hh);if(!t.some(v=>Math.abs(v-y)<8))t.push(y)});return t.sort((a,b)=>a-b)}
+const smooth=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+function goTo(y){lockUntil=Date.now()+1100;scrollTo({top:y,behavior:smooth()})}
+function step(d){const P=points(),y=scrollY,L=P[P.length-1];
+  if(d>0){if(y>=L-2)return false;goTo(P.find(v=>v>y+2));return true}
+  if(y<=0||y>L+2)return false;const prev=[...P].reverse().find(v=>v<y-2);goTo(prev??0);return true}
+function fade(){const c=cov();if(!c)return;const P=points(),T=P[1],G=P[2]||T+1,tp=document.getElementById('tpage');
+  const a=Math.min(1,Math.max(0,scrollY/Math.max(1,T*.6)));
+  if(tp){tp.style.opacity=String(1-a);tp.style.transform=`scale(${1+a*.04})`;tp.classList.toggle('gone',a>=.98);tp.style.pointerEvents=a>.3?'none':''}
+  const p=Math.min(1,Math.max(0,(scrollY-T)/Math.max(1,(G-T)*.55)));
+  c.style.opacity=String(1-p);c.style.transform=`translateY(${-p*10}vh)`;c.classList.toggle('gone',p>=.98);c.style.pointerEvents=p>.3||a<.7?'none':''}
+addEventListener('scroll',()=>{fade();if(!cov())return;const y=scrollY;if(y!==lastY)dir=y>lastY?1:-1;lastY=y;
+  clearTimeout(snapT);snapT=setTimeout(()=>{if(Date.now()<lockUntil)return;const P=points(),y=scrollY,L=P[P.length-1];
+    if(y>L+2||P.some(v=>Math.abs(v-y)<3))return;
+    if(dir>0)goTo(P.find(v=>v>y));else goTo([...P].reverse().find(v=>v<y)??0)},140)},{passive:true});
+addEventListener('resize',fade);
+addEventListener('wheel',e=>{if(!cov()||Math.abs(e.deltaY)<2)return;if(Date.now()<lockUntil){e.preventDefault();return}
+  if(step(e.deltaY>0?1:-1))e.preventDefault()},{passive:false});
+addEventListener('keydown',e=>{if(!cov()||e.target.closest('input,textarea,select,button'))return;
+  const d=['ArrowDown','PageDown',' '].includes(e.key)?1:['ArrowUp','PageUp'].includes(e.key)?-1:0;if(!d)return;
+  if(Date.now()<lockUntil){e.preventDefault();return}if(step(d))e.preventDefault()});
+/* recherche : une barre qui prend la place du bandeau des onglets, sur la page en cours */
+const SB=document.getElementById('sbar'),SBQ=document.getElementById('sbq'),SBR=document.getElementById('sbr'),SBL=document.querySelector('nav a[data-n="recherche"]');
+function sbOpen(o){SB.hidden=!o;document.querySelector('header').classList.toggle('srch',o);SBL.setAttribute('aria-expanded',String(o));if(o){SBQ.focus();SBQ.select()}else SBR.innerHTML=''}
+SBL.addEventListener('click',e=>{e.preventDefault();sbOpen(SB.hidden)});
+let sbT=0;
+function sbRun(){const q=SBQ.value.trim();if(q.length<2){SBR.innerHTML='';return}
+  if(!LIVE){SBR.innerHTML='<p class="note">La recherche portera sur le texte intégral des notes dès la parution de la première.</p>';return}
+  SBR.innerHTML='<p class="note">Recherche…</p>';
+  loadDoc().then(()=>{if(SBQ.value.trim()!==q)return;const l=hits(q),f=RB('finances');
+    SBR.innerHTML=(l.length?l.slice(0,6).map(p=>`<a class="hit" style="--c:${col(f)}" ${go(p.id)}><span class="note"><span class="sw"></span>${esc(f.t)} · ${esc(secLabel(p))}</span><span>${mark(snip(p,q),q)}</span></a>`).join('')+(l.length>6?`<a class="more" href="#recherche" data-all>Voir les ${l.length} passages ›</a>`:''):`<p class="note">Aucun passage pour « ${esc(q)} ».</p>`)})}
+SBQ.addEventListener('input',()=>{clearTimeout(sbT);sbT=setTimeout(sbRun,250)});
+document.getElementById('sb').addEventListener('submit',e=>{e.preventDefault();clearTimeout(sbT);sbRun()});
+SB.addEventListener('click',e=>{if(e.target.closest('.sbx')){sbOpen(false);return}
+  const a=e.target.closest('[data-all]');if(a){e.preventDefault();sq=SBQ.value.trim();sbOpen(false);last='';if(location.hash==='#recherche')route();else location.hash='recherche';return}
+  const g=e.target.closest('[data-go]');if(g){e.preventDefault();pend=g.dataset.go;sbOpen(false);if(location.hash==='#finances-lire'&&last==='finances-lire'){jump(pend);pend=null}else location.hash='finances-lire'}});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!SB.hidden){sbOpen(false);SBL.focus()}});
 app.addEventListener('click',e=>{
+  const tb=e.target.closest('[data-toc]');if(tb){tocHid=tb.dataset.toc==='0';const rd=document.querySelector('.rd');rd.classList.toggle('wide',tocHid);if(!tocHid)document.querySelector('.toc a.on')?.scrollIntoView({block:'nearest'});return}
   const g=e.target.closest('[data-go]');if(g){pend=g.dataset.go;if(g.getAttribute('href')===location.hash){e.preventDefault();route()}return}
   const t=e.target.closest('[data-et]');if(t){openEt=+t.dataset.et;document.getElementById('grid').innerHTML=grid();return}
   const k=e.target.closest('[data-ask]');if(k){const o=document.getElementById('ares');document.getElementById('aqq').value=k.dataset.ask;o.innerHTML='<p class="note">Recherche dans les notes…</p>';ask(k.dataset.ask).then(h=>o.innerHTML=h);return}
