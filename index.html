@@ -165,7 +165,9 @@ mark{background:#f1dfb4;color:inherit;padding:0 2px;border-radius:2px}
 .toc a.on{font-weight:700;color:var(--ink)}
 .prepn{background:var(--blue-pale);border:1px solid var(--p2);padding:16px 18px;margin-top:20px}
 .flash{animation:fl 2s ease-out}
-.etx{font-size:16px;line-height:1.6;color:var(--mut);margin-top:14px;max-width:62ch}
+.etx{font-size:15px;line-height:1.55;color:var(--mut);margin:0 0 14px;padding-left:16px;border-left:1px solid var(--rule)}
+.intro h1{font-size:clamp(30px,3.6vw,44px)}
+.intro.intro{align-items:start;padding-bottom:20px}
 html,.toc,.scroll,.art .tw{scrollbar-width:thin;scrollbar-color:#c3c9c7 transparent}
 ::-webkit-scrollbar{width:6px;height:6px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:#c3c9c7;border-radius:3px}::-webkit-scrollbar-thumb:hover{background:#8f9997}
 .eg h3{font:600 13px/1 var(--bf);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin:0;padding-bottom:10px;border-bottom:1px solid var(--ink)}
@@ -376,8 +378,8 @@ const go=id=>`href="#finances-lire" data-go="${id}"`;
 /* ---- views ---- */
 function home(){
   return `<section class="band" style="padding-bottom:0"><div class="in">
-  <div class="intro"><div><h1>Comprendre les grands choix publics avant 2027</h1><p class="lede">Quatorze notes thématiques et une synthèse sur les enjeux qui appellent l'action de l'État en vue des élections de 2027. Chacune dresse un état des lieux rigoureux et non partisan et présente les options portées au débat.</p><p class="etx">Elles sont rangées en cinq étages, du cadre le plus contraignant aux conditions de l'action. D'abord la contrainte financière, qui fixe les marges de tous les autres choix ; puis les forces de fond qui évoluent lentement (démographie, immigration, travail, productivité, école) ; les défis venus de l'extérieur, qui s'inscrivent dans la durée (climat, défense et Europe) ; ce que les Français attendent au quotidien (sécurité, santé, pauvreté et inégalités, logement, services publics) ; enfin la capacité de décider et de tenir ces choix dans la durée. La synthèse relie les cinq étages et souligne les points où experts et opinion divergent.</p></div>
-  ${LIVE?`<form class="srch" id="sf" role="search"><label for="q" style="position:absolute;left:-9999px">Rechercher</label><input id="q" type="search" placeholder="Chercher dans les notes : niches fiscales, taux…"><button>Chercher</button></form>`:''}</div></div></section>
+  <div class="intro"><div><h1>Comprendre les grands choix publics avant 2027</h1><p class="lede">Quatorze notes thématiques et une synthèse sur les enjeux qui appellent l'action de l'État en vue des élections de 2027. Chacune dresse un état des lieux rigoureux et non partisan et présente les options portées au débat.</p></div>
+  <div class="side"><p class="etx">Elles sont rangées en cinq étages, du cadre le plus contraignant aux conditions de l'action. D'abord la contrainte financière, qui fixe les marges de tous les autres choix ; puis les forces de fond qui évoluent lentement (démographie, immigration, travail, productivité, école) ; les défis venus de l'extérieur, qui s'inscrivent dans la durée (climat, défense et Europe) ; ce que les Français attendent au quotidien (sécurité, santé, pauvreté et inégalités, logement, services publics) ; enfin la capacité de décider et de tenir ces choix dans la durée. La synthèse relie les cinq étages et souligne les points où experts et opinion divergent.</p>${LIVE?`<form class="srch" id="sf" role="search"><label for="q" style="position:absolute;left:-9999px">Rechercher</label><input id="q" type="search" placeholder="Chercher dans les notes : niches fiscales, taux…"><button>Chercher</button></form>`:''}</div></div></div></section>
   <div class="grid" id="grid">${grid()}</div>
   ${LIVE?`<section class="band qa"><div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px 48px;align-items:start">
   <div><h2>Poser une question aux notes</h2><p>Posez une question en langage courant. La réponse s'appuie uniquement sur le texte des notes parues et renvoie aux passages utilisés.</p>
