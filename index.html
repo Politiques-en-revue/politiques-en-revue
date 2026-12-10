@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Politiques en revue</title>
-<meta name="description" content="Quatorze rapports et une synthèse sur les enjeux qui appellent l'action de l'État en vue des élections de 2027 : un état des lieux rigoureux et non partisan, et les options portées au débat.">
+<meta name="description" content="Quatorze notes thématiques et une synthèse sur les enjeux qui appellent l'action de l'État en vue des élections de 2027 : un état des lieux rigoureux et non partisan, et les options portées au débat.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Source+Sans+3:wght@400;600&family=Archivo:wght@400;600;800;900&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
@@ -255,14 +255,14 @@ html,.toc,.scroll,.art .tw{scrollbar-width:thin;scrollbar-color:#c3c9c7 transpar
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<div class="demo">Site en préparation : les premiers rapports paraîtront prochainement.</div>
+<div class="demo">Site en préparation : les premières notes paraîtront prochainement.</div>
 <header><div class="in">
 <a class="logo" href="#accueil"><i></i>Politiques en revue</a>
-<nav><a href="#accueil" data-n="accueil">Les rapports</a><a href="#recherche" data-n="recherche">Rechercher</a><a href="#archives" data-n="archives">Archives</a><a href="#a-propos" data-n="a-propos">À propos</a></nav>
+<nav><a href="#accueil" data-n="accueil">Les notes</a><a href="#recherche" data-n="recherche">Rechercher</a><a href="#archives" data-n="archives">Archives</a><a href="#a-propos" data-n="a-propos">À propos</a></nav>
 </div></header>
 <main id="app"><p class="band">Chargement…</p></main>
 <footer class="band"><div class="in">
-<div><strong style="color:var(--ink)">Politiques en revue</strong><br>Des rapports pour comprendre les choix publics avant 2027.</div>
+<div><strong style="color:var(--ink)">Politiques en revue</strong><br>Des notes pour comprendre les choix publics avant 2027.</div>
 <div>Contact : à venir<br>Licence des contenus : à définir</div>
 <div><a href="#archives">Toutes les versions</a><br><a href="#a-propos">Méthode et citation</a></div>
 </div></footer>
@@ -273,7 +273,7 @@ const ET=[["La contrainte commune","Le cadre financier dans lequel s'inscrivent 
 ["Les chocs extérieurs","Les contraintes qui viennent du climat et du monde."],
 ["Sécurité, cohésion et biens essentiels","Ce que les Français attendent au quotidien de l'action publique."],
 ["La capacité de décider","Les conditions pour tenir des choix dans la durée."],
-["La synthèse","L'ensemble des rapports mis en perspective."]];
+["La synthèse","L'ensemble des notes mises en perspective."]];
 const K='#1d1d1d',SW='stroke="'+K+'" stroke-width="1.6" fill="none"';
 const hat=(x,y,w,h,g)=>{let o='';for(let i=-h;i<w;i+=g)o+=`<line x1="${x+Math.max(i,0)}" y1="${y+Math.max(-i,0)}" x2="${x+Math.min(i+h,w)}" y2="${y+Math.min(h,w-i)}" stroke="${K}" stroke-width="1.2"/>`;return o};
 const TH={
@@ -309,7 +309,7 @@ const vars=e=>{const c=TH[th].col[e];return `--c:${c[0]};--on:${c[1]};--dk:${c[2
 function applyTh(){const t=TH[th],st=document.documentElement.style;document.documentElement.dataset.th=th;st.setProperty('--bg',t.bg);st.setProperty('--hf',t.hf);st.setProperty('--bf',t.bf);st.setProperty('--hw',t.hw);
   const pk=document.getElementById('thp');if(pk)pk.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.th===th)));const d=document.getElementById('thd');if(d)d.textContent=t.desc;}
 let openEt=-1;
-/* Contenu de la fiche du rapport publié : à remplir à la parution. */
+/* Contenu de la fiche de la note publiée : à remplir à la parution. */
 const ESS=[];
 const DOC_META={big:[],sub:"",lead:"",keys:[],parts:[]};
 const R=[
@@ -327,20 +327,20 @@ const R=[
 ["logement",12,"Le logement","Coût du logement, construction, aides publiques, et effets sur l'emploi, la natalité et le climat.",3],
 ["territoires",13,"Les territoires et les services publics","Accès aux services publics, fractures territoriales et situation des outre-mer.",3],
 ["democratie",14,"La démocratie et la gouvernance du long terme","Confiance dans les institutions, capacité à décider sur le long terme et lien social.",4],
-["synthese","S","Le rapport de synthèse","Les quatorze rapports mis en perspective, avec les points où experts et opinion divergent.",5]
-].map(a=>a[5]==='pub'?{id:a[0],n:a[1],t:a[2],e:a[3],d:a[4],pub:true,full:a[2],file:'rapports/dette-v1.html',v:[{n:'1',d:'2026-12',pdf:'pdf/politiques-en-revue_dette-publique_v1.pdf',ch:[["+","Première version"]]}]}:{id:a[0],n:a[1],t:a[2],d:a[3],e:a[4],pub:false,v:[]});
+["synthese","S","La note de synthèse","Les quatorze notes thématiques mises en perspective, avec les points où experts et opinion divergent.",5]
+].map(a=>a[5]==='pub'?{id:a[0],n:a[1],t:a[2],e:a[3],d:a[4],pub:true,full:a[2],file:'notes/dette-v1.html',v:[{n:'1',d:'2026-12',pdf:'pdf/politiques-en-revue_dette-publique_v1.pdf',ch:[["+","Première version"]]}]}:{id:a[0],n:a[1],t:a[2],d:a[3],e:a[4],pub:false,v:[]});
 const RB=id=>R.find(r=>r.id===id);
 const LIVE=R.some(r=>r.pub);
-/* Liens entre rapports : [partie, section, rapport cible, phrase]. À remplir à la parution. */
+/* Liens entre notes : [partie, section, note cible, phrase]. À remplir à la parution. */
 const LK=[];
 const M=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
 const fd=s=>{const p=s.split('-').map(Number);return (p[2]?p[2]+(p[2]===1?'er ':' '):'')+M[p[1]-1]+' '+p[0]};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const nz=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 const app=document.getElementById('app');
-const cover=r=>`<div class="cover${r.pub?'':' prep'}" style="--c:${col(r)}"><span class="no">${r.n==='S'?'Synthèse':'Rapport n° '+r.n}</span><span class="ti">${esc(r.t)}</span><span class="ed">${r.pub?'Version '+r.v[0].n+' · '+fd(r.v[0].d):'En préparation'}</span></div>`;
+const cover=r=>`<div class="cover${r.pub?'':' prep'}" style="--c:${col(r)}"><span class="no">${r.n==='S'?'Synthèse':'Note n° '+r.n}</span><span class="ti">${esc(r.t)}</span><span class="ed">${r.pub?'Version '+r.v[0].n+' · '+fd(r.v[0].d):'En préparation'}</span></div>`;
 const card=r=>`<a class="cv" href="#${r.id}">${cover(r)}</a>`;
-const subForm=id=>`<p class="note">L'abonnement par e-mail ouvrira avec la parution du premier rapport.</p>`;
+const subForm=id=>`<p class="note">L'abonnement par e-mail ouvrira avec la parution de la première note.</p>`;
 const sym={"+":["p","+"],"~":["u","↻"],"−":["m","−"]};
 const chg=l=>`<ul class="chg">${l.map(([k,t])=>`<li><b class="${sym[k][0]}">${sym[k][1]}</b><span>${esc(t)}</span></li>`).join('')}</ul>`;
 
@@ -375,37 +375,37 @@ const go=id=>`href="#finances-lire" data-go="${id}"`;
 /* ---- views ---- */
 function home(){
   return `<section class="band" style="padding-bottom:0"><div class="in">
-  <div class="intro"><div><h1>Comprendre les grands choix publics avant 2027</h1><p class="lede">Quatorze rapports et une synthèse sur les enjeux qui appellent l'action de l'État en vue des élections de 2027. Chacun dresse un état des lieux rigoureux et non partisan et présente les options portées au débat.</p></div>
-  ${LIVE?`<form class="srch" id="sf" role="search"><label for="q" style="position:absolute;left:-9999px">Rechercher</label><input id="q" type="search" placeholder="Chercher dans les rapports : niches fiscales, taux…"><button>Chercher</button></form>`:''}</div></div></section>
+  <div class="intro"><div><h1>Comprendre les grands choix publics avant 2027</h1><p class="lede">Quatorze notes thématiques et une synthèse sur les enjeux qui appellent l'action de l'État en vue des élections de 2027. Chacune dresse un état des lieux rigoureux et non partisan et présente les options portées au débat.</p></div>
+  ${LIVE?`<form class="srch" id="sf" role="search"><label for="q" style="position:absolute;left:-9999px">Rechercher</label><input id="q" type="search" placeholder="Chercher dans les notes : niches fiscales, taux…"><button>Chercher</button></form>`:''}</div></div></section>
   <div class="grid" id="grid">${grid()}</div>
   ${LIVE?`<section class="band qa"><div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px 48px;align-items:start">
-  <div><h2>Poser une question aux rapports</h2><p>Posez une question en langage courant. La réponse s'appuie uniquement sur le texte des rapports parus et renvoie aux passages utilisés.</p>
+  <div><h2>Poser une question aux notes</h2><p>Posez une question en langage courant. La réponse s'appuie uniquement sur le texte des notes parues et renvoie aux passages utilisés.</p>
   <div class="chips">${["Pourquoi la dette augmente-t-elle toute seule ?","Combien rapporteraient les niches fiscales ?","Que proposent les candidats pour réduire le déficit ?"].map(t=>`<button class="alt" data-ask="${esc(t)}">${esc(t)}</button>`).join('')}</div></div>
   <div><form id="af" class="srch"><label for="aqq" style="position:absolute;left:-9999px">Votre question</label><input id="aqq" placeholder="Votre question…"><button>Demander</button></form><div id="ares" class="ares" aria-live="polite"></div></div>
   </div></section>`:''}
   <section class="band"><div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px">
-  <div><h2>Comment lire ces rapports</h2><p>Chaque rapport s'ouvre sur une synthèse de quelques pages, puis monte progressivement en précision. Les titres énoncent la conclusion de chaque partie, chaque chiffre renvoie à sa source, et un glossaire définit les termes techniques.</p><p><a href="#a-propos">La méthode en détail</a></p></div>
-  <div><h2>Être prévenu</h2><p>Abonnez-vous pour recevoir un court message à la parution d'un rapport ou d'une nouvelle version, avec ce qui a changé.</p>${subForm('em1')}</div>
+  <div><h2>Comment lire ces notes</h2><p>Chaque note s'ouvre sur une synthèse de quelques pages, puis monte progressivement en précision. Les titres énoncent la conclusion de chaque partie, chaque chiffre renvoie à sa source, et un glossaire définit les termes techniques.</p><p><a href="#a-propos">La méthode en détail</a></p></div>
+  <div><h2>Être prévenu</h2><p>Abonnez-vous pour recevoir un court message à la parution d'une note ou d'une nouvelle version, avec ce qui a changé.</p>${subForm('em1')}</div>
   </div></section>`;
 }
 function grid(){
   return ET.map((e,i)=>{const rs=R.filter(r=>r.e===i),np=rs.filter(r=>r.pub).length;
     if(openEt===i)return `<div class="gcol" style="${vars(i)}"><div class="open"><div class="oh"><div><span class="lab"><i class="o"></i>${i<5?'Étage '+(i+1):'Synthèse'}</span><button data-et="-1" aria-label="Refermer">‹</button></div><h2>${esc(e[0])}</h2></div>${rs.map(r=>`<a class="row${r.pub?' pub':''}" href="#${r.id}"><span>${r.n!=='S'?r.n+'. ':''}${esc(r.t)}</span>${r.pub?'<span class="rnd" style="width:34px;height:34px;font-size:16px">›</span>':'<span class="pill">En préparation</span>'}</a>`).join('')}</div></div>`;
-    return `<div class="gcol${i%2?' flip':''}" style="${vars(i)}"><button class="tile" data-et="${i}" aria-expanded="false"><span class="lab"><i></i>${i<5?'Étage '+(i+1):'Synthèse'}</span><h2>${esc(e[0])}</h2><span class="cnt">${rs.length} rapport${rs.length>1?'s':''}${np?` · ${np} paru`:''}<span class="rnd">›</span></span></button><div class="ill">${art(i)}</div></div>`}).join('');
+    return `<div class="gcol${i%2?' flip':''}" style="${vars(i)}"><button class="tile" data-et="${i}" aria-expanded="false"><span class="lab"><i></i>${i<5?'Étage '+(i+1):'Synthèse'}</span><h2>${esc(e[0])}</h2><span class="cnt">${rs.length} note${rs.length>1?'s':''}${np?` · ${np} parue${np>1?'s':''}`:''}<span class="rnd">›</span></span></button><div class="ill">${art(i)}</div></div>`}).join('');
 }
 
 function noteTop(r){return `<div class="note-top" style="${vars(r.e)}"><span class="lab"><i></i>${r.e<5?'Étage '+(r.e+1)+' · ':''}${esc(ET[r.e][0])}</span><button id="shr">Partager ↗</button></div>`}
 function report(r){
   if(!r.pub){const from=RB('finances').pub?LK.filter(l=>l[2]===r.id):[];
-    return `${noteTop(r)}<div class="nt" style="${vars(r.e)}"><div class="main"><p class="crumb"><a href="#accueil">Les rapports</a> / ${r.n==='S'?'Synthèse':'Rapport n° '+r.n}</p><h1>${esc(r.t)}</h1><p class="ld">${esc(r.d)}</p><p style="margin-top:20px"><span class="pill">En préparation</span></p>
-    ${from.length?`<div class="sec"><h2>Déjà annoncé dans le rapport sur la dette</h2><div class="sees">${from.map(l=>`<a class="see" style="--c:${col(RB('finances'))}" ${go(l[1])}><span class="note">Rapport n° 1, ${esc(secLabel({h:l[1],ht:''}).toLowerCase())}</span><strong>${esc(RB('finances').t)}</strong><span>${esc(l[3])}</span></a>`).join('')}</div></div>`:''}
+    return `${noteTop(r)}<div class="nt" style="${vars(r.e)}"><div class="main"><p class="crumb"><a href="#accueil">Les notes</a> / ${r.n==='S'?'Synthèse':'Note n° '+r.n}</p><h1>${esc(r.t)}</h1><p class="ld">${esc(r.d)}</p><p style="margin-top:20px"><span class="pill">En préparation</span></p>
+    ${from.length?`<div class="sec"><h2>Déjà annoncé dans la note sur la dette</h2><div class="sees">${from.map(l=>`<a class="see" style="--c:${col(RB('finances'))}" ${go(l[1])}><span class="note">Note n° 1, ${esc(secLabel({h:l[1],ht:''}).toLowerCase())}</span><strong>${esc(RB('finances').t)}</strong><span>${esc(l[3])}</span></a>`).join('')}</div></div>`:''}
     <div class="sec"><h2>Être prévenu de sa parution</h2>${subForm('em3')}</div></div><div class="figs"><div class="ill">${art(r.e)}</div></div></div>`}
   const v=r.v[0],m=DOC_META;
   return `${noteTop(r)}<div class="nt" style="${vars(r.e)}"><div class="main">
-  <p class="crumb"><a href="#accueil">Les rapports</a> / Rapport n° ${r.n} · version ${v.n} · ${fd(v.d)}</p>
+  <p class="crumb"><a href="#accueil">Les notes</a> / Note n° ${r.n} · version ${v.n} · ${fd(v.d)}</p>
   <h1>${esc(r.t)}</h1><p class="st">${esc(r.full)}</p>
   <p class="ld">${esc(m.lead)}</p>
-  <a class="cta" href="#finances-lire"><svg width="34" height="40" viewBox="0 0 34 40" aria-hidden="true"><path d="M3 1h20l8 8v30H3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 14h18M8 20h18M8 26h18M8 32h12" stroke="currentColor" stroke-width="2"/></svg><span><strong>Lire le rapport en ligne</strong> (environ 36 000 mots)</span><span class="rnd">›</span></a>
+  <a class="cta" href="#finances-lire"><svg width="34" height="40" viewBox="0 0 34 40" aria-hidden="true"><path d="M3 1h20l8 8v30H3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 14h18M8 20h18M8 26h18M8 32h12" stroke="currentColor" stroke-width="2"/></svg><span><strong>Lire la note en ligne</strong> (environ 36 000 mots)</span><span class="rnd">›</span></a>
   <button class="alt cta2" data-dl>Télécharger le PDF (66 pages)</button> <span class="note" data-dlm></span>
   <p class="note" style="margin-top:14px">${esc(m.sub)}. La synthèse se lit en un quart d'heure.</p>
   </div><div class="figs">${m.big.map(b=>`<div><strong>${esc(b[0])}</strong><span>${esc(b[1])}</span></div>`).join('')}</div></div>
@@ -413,60 +413,60 @@ function report(r){
   <div class="sec" style="margin-top:0;border-top:0;padding-top:0"><h2>L'essentiel</h2><div class="ess">${ESS.map(g=>`<section class="eg"><h3>${g.k}</h3><ul>${g.i.map(x=>`<li><a ${go(x[1])}>${esc(x[0])}</a></li>`).join('')}</ul></section>`).join('')}</div></div>
   <div class="sec"><details class="kfd"><summary><h2 style="display:inline">Tous les chiffres clés</h2></summary><div id="kf" class="kf"><p class="note">Chargement…</p></div></details></div>
   <div class="sec"><h2>Le plan</h2><ol class="plan" style="list-style:none;padding:0"><li><a ${go('synthese')}>Synthèse</a></li><li><a ${go('introduction')}>Introduction</a></li>${m.parts.map((t,i)=>`<li><a ${go('partie-'+(i+1))}>Partie ${i+1}. ${esc(t)}</a></li>`).join('')}<li><a ${go('conclusion')}>Conclusion</a></li><li><a ${go('glossaire')}>Glossaire</a></li></ol></div>
-  <div class="sec"><h2>Liens avec les autres rapports</h2><div class="sees">${LK.map(l=>{const o=RB(l[2]);return `<a class="see" style="--c:${col(o)}" href="#${o.id}"><span class="note">Depuis la ${esc(secLabel({h:l[1],ht:''}).toLowerCase())} · rapport n° ${o.n}, à paraître</span><strong>${esc(o.t)}</strong><span>${esc(l[3])}</span></a>`}).join('')}</div></div>
+  <div class="sec"><h2>Liens avec les autres notes</h2><div class="sees">${LK.map(l=>{const o=RB(l[2]);return `<a class="see" style="--c:${col(o)}" href="#${o.id}"><span class="note">Depuis la ${esc(secLabel({h:l[1],ht:''}).toLowerCase())} · note n° ${o.n}, à paraître</span><strong>${esc(o.t)}</strong><span>${esc(l[3])}</span></a>`}).join('')}</div></div>
   <div class="sec"><h2>Toutes les versions</h2><div class="scroll"><table class="stack"><thead><tr><th>Version</th><th>Publiée</th><th>Changements</th><th>Fichier</th></tr></thead><tbody>${r.v.map((x,i)=>`<tr><td class="n"><strong>${x.n}</strong>${i===0?' <span class="tag cur">actuelle</span>':''}</td><td class="n">${fd(x.d)}</td><td>${x.ch.map(c=>esc(c[1])).join(' ; ')}</td><td class="n"><a href="#finances" data-dl>PDF</a></td></tr>`).join('')}</tbody></table></div><p class="note">Les versions suivantes s'ajouteront ici à chaque actualisation, et la comparaison entre versions apparaîtra.</p></div>
-  <div class="sec"><h2>Citer ce rapport</h2><p class="cite" id="cit">Politiques en revue, « ${esc(r.full)} », version ${v.n}, ${fd(v.d)}. ${location.origin}${location.pathname}#finances</p><button class="alt" id="cpy">Copier la référence</button></div>
-  <div class="sec"><h2>Suivre ce rapport</h2>${subForm('em2')}</div>
+  <div class="sec"><h2>Citer cette note</h2><p class="cite" id="cit">Politiques en revue, « ${esc(r.full)} », version ${v.n}, ${fd(v.d)}. ${location.origin}${location.pathname}#finances</p><button class="alt" id="cpy">Copier la référence</button></div>
+  <div class="sec"><h2>Suivre cette note</h2>${subForm('em2')}</div>
   </div></div></section>`;
 }
 function fillReport(){loadDoc().then(()=>{const k=document.getElementById('kf');if(!k)return;const d=document.createElement('div');d.innerHTML=DOC;const st=d.querySelector('#synthese-statut');const ul=st&&st.nextElementSibling;const E=document.getElementById('ess');
 if(E&&ul){const lab={"Établi":["Ce qui est établi","e1"],"Débattu":["Ce qui est débattu","e2"],"Dépendant d'hypothèses":["Ce qui dépend d'hypothèses","e3"]};E.innerHTML=[...ul.querySelectorAll('li')].map(li=>{const k=(li.querySelector('strong')?.textContent.trim()||'').replace(/’/g,"'");const t=li.textContent.replace(li.querySelector('strong')?.textContent||'','').replace(/^\s*:\s*/,'');const items=t.split(' ; ').map(x=>x.replace(/\.$/,''));const L=lab[k]||[k,'e1'];return `<div class="${L[1]}"><h3>${esc(L[0])}</h3><ul>${items.map(x=>`<li>${esc(x.charAt(0).toUpperCase()+x.slice(1))}</li>`).join('')}</ul></div>`}).join('')}
 const op=d.querySelector('#synthese-options');const ol=op&&op.nextElementSibling;const O=document.getElementById('opt');
 if(O&&ol){O.innerHTML='<ol class="keys">'+[...ol.querySelectorAll(':scope>li')].map(li=>`<li>${esc(li.querySelector('strong')?.textContent||li.textContent)}</li>`).join('')+'</ol>';const n=ol.nextElementSibling;if(n&&n.tagName==='P')O.innerHTML+=`<p class="note">${esc(n.textContent)}</p>`}
-const bq=d.querySelector('blockquote');if(bq){const t=bq.querySelector('table');k.innerHTML='';if(t){t.querySelector('thead')?.remove();k.appendChild(t)}}}).catch(()=>{const k=document.getElementById('kf');if(k)k.innerHTML='<p class="note">Impossible de charger le rapport.</p>'})}
+const bq=d.querySelector('blockquote');if(bq){const t=bq.querySelector('table');k.innerHTML='';if(t){t.querySelector('thead')?.remove();k.appendChild(t)}}}).catch(()=>{const k=document.getElementById('kf');if(k)k.innerHTML='<p class="note">Impossible de charger la note.</p>'})}
 
 function readView(){
   return `<section class="band"><div class="in rd" style="--c:${col(RB('finances'))}">
-  <nav class="toc" aria-label="Sommaire" id="toc"><p class="crumb"><a href="#finances">‹ Fiche du rapport</a></p><p class="note">Chargement du sommaire…</p></nav>
-  <article class="art" id="art"><p class="note">Chargement du rapport…</p></article></div></section>`;
+  <nav class="toc" aria-label="Sommaire" id="toc"><p class="crumb"><a href="#finances">‹ Fiche de la note</a></p><p class="note">Chargement du sommaire…</p></nav>
+  <article class="art" id="art"><p class="note">Chargement de la note…</p></article></div></section>`;
 }
 function fillRead(target){
   loadDoc().then(html=>{
     const art=document.getElementById('art');if(!art)return;const r=RB('finances');
-    art.innerHTML=`<p class="crumb">Rapport n° 1 · version ${r.v[0].n} · ${fd(r.v[0].d)} · ${esc(DOC_META.sub)}</p><h1 style="margin-bottom:8px">${esc(r.full)}</h1><p><button class="alt" data-dl>Télécharger le PDF</button> <span class="note" data-dlm></span></p>`+html;
-    LK.forEach(l=>{const h=document.getElementById(l[1]);if(!h)return;let n=h.nextElementSibling;while(n&&!/^H[23]$/.test(n.tagName)&&!n.classList.contains('footnotes'))n=n.nextElementSibling;const o=RB(l[2]);const a=document.createElement('a');a.className='see';a.style.setProperty('--c',col(o));a.href='#'+o.id;a.innerHTML=`<span class="note">Voir aussi · rapport n° ${o.n}, à paraître</span><strong>${esc(o.t)}</strong><span>${esc(l[3])}</span>`;n?n.before(a):art.appendChild(a)});
+    art.innerHTML=`<p class="crumb">Note n° 1 · version ${r.v[0].n} · ${fd(r.v[0].d)} · ${esc(DOC_META.sub)}</p><h1 style="margin-bottom:8px">${esc(r.full)}</h1><p><button class="alt" data-dl>Télécharger le PDF</button> <span class="note" data-dlm></span></p>`+html;
+    LK.forEach(l=>{const h=document.getElementById(l[1]);if(!h)return;let n=h.nextElementSibling;while(n&&!/^H[23]$/.test(n.tagName)&&!n.classList.contains('footnotes'))n=n.nextElementSibling;const o=RB(l[2]);const a=document.createElement('a');a.className='see';a.style.setProperty('--c',col(o));a.href='#'+o.id;a.innerHTML=`<span class="note">Voir aussi · note n° ${o.n}, à paraître</span><strong>${esc(o.t)}</strong><span>${esc(l[3])}</span>`;n?n.before(a):art.appendChild(a)});
     ['synthese','glossaire'].forEach(id=>{const h=document.getElementById(id);if(!h)return;let n=h.nextElementSibling;const d=document.createElement('details'),sm=document.createElement('summary');d.className='fold';h.before(d);sm.appendChild(h);d.appendChild(sm);while(n&&n.tagName!=='H2'&&!n.classList.contains('footnotes')){const x=n.nextElementSibling;d.appendChild(n);n=x}});
-    const hs=[...art.querySelectorAll('h2[id],h3[id]')];let t='<p class="crumb"><a href="#finances">‹ Fiche du rapport</a></p><strong>Sommaire</strong><ol style="list-style:none;padding:0">';
+    const hs=[...art.querySelectorAll('h2[id],h3[id]')];let t='<p class="crumb"><a href="#finances">‹ Fiche de la note</a></p><strong>Sommaire</strong><ol style="list-style:none;padding:0">';
     hs.forEach(h=>{if(h.tagName==='H2'){t+=`<li><a href="#finances-lire" data-go="${h.id}">${esc(h.id.startsWith('partie-')?'Partie '+h.id.slice(7):h.textContent)}</a>`;const subs=[];let n=h.nextElementSibling;while(n&&n.tagName!=='H2'){if(n.tagName==='H3'&&n.id&&n.id.startsWith('section-'))subs.push(n);n=n.nextElementSibling}t+=subs.length?`<div class="tsub">${subs.map(s=>`<a href="#finances-lire" data-go="${s.id}">${esc(s.textContent.match(/^\d+\.\d+/)[0])} ${esc(s.textContent.replace(/^\d+\.\d+\s*/,'').slice(0,60))}${s.textContent.length>66?'…':''}</a>`).join('')}</div>`:'';t+='</li>'}});
     document.getElementById('toc').innerHTML=t+'</ol>';
     if(target)jump(target);
-  }).catch(()=>{const a=document.getElementById('art');if(a)a.innerHTML='<p>Impossible de charger le rapport.</p>'});
+  }).catch(()=>{const a=document.getElementById('art');if(a)a.innerHTML='<p>Impossible de charger la note.</p>'});
 }
 function jump(id){const el=document.getElementById(id);if(!el)return;for(let p=el.closest('details');p;p=p.parentElement.closest('details'))p.open=true;el.scrollIntoView({block:'start'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}
 
-function searchView(){return `<section class="band"><div class="in"><h1>Rechercher dans les rapports</h1>
+function searchView(){return `<section class="band"><div class="in"><h1>Rechercher dans les notes</h1>
   <form class="srch" id="sf2" role="search" style="max-width:640px;margin-top:18px"><label for="q2" style="position:absolute;left:-9999px">Rechercher</label><input id="q2" type="search" value="${esc(sq)}" placeholder="Un mot, une notion, un chiffre…"><button>Chercher</button></form>
-  <p class="note" id="rc">${!LIVE?'La recherche portera sur le texte intégral des rapports dès la parution du premier.':sq?'Recherche…':'Tapez un mot pour chercher dans le texte intégral des rapports parus.'}</p><div class="res" id="rl"></div></div></section>`}
+  <p class="note" id="rc">${!LIVE?'La recherche portera sur le texte intégral des notes dès la parution de la première.':sq?'Recherche…':'Tapez un mot pour chercher dans le texte intégral des notes parues.'}</p><div class="res" id="rl"></div></div></section>`}
 function fillSearch(){if(!sq||!LIVE)return;loadDoc().then(()=>{const l=hits(sq),f=RB('finances');
   document.getElementById('rc').textContent=`${l.length} passage${l.length>1?'s':''} pour « ${sq} »`+(l.length>50?', les 50 plus pertinents sont affichés.':'.');
   document.getElementById('rl').innerHTML=l.slice(0,50).map(p=>`<a class="hit" style="--c:${col(f)}" ${go(p.id)}><span class="note"><span class="sw"></span>${esc(f.t)} · ${esc(secLabel(p))}</span><span>${mark(snip(p,sq),sq)}</span></a>`).join('')})}
 
 function ask(q){return loadDoc().then(()=>{const l=hits(q),seen=new Set(),top=[];for(const p of l){if(seen.has(p.h))continue;seen.add(p.h);top.push(p);if(top.length===3)break}
-  if(!top.length)return '<p class="note">Les rapports parus ne semblent pas traiter cette question.</p>';
-  return `<p><strong>Ce que dit le rapport :</strong></p><ul class="ans">${top.map((p,i)=>`<li>${esc(p.lead)} <a ${go(p.id)}>[${i+1}] ${esc(secLabel(p))}</a></li>`).join('')}</ul><p class="note">Démonstration : les passages sont retrouvés par mots-clés et cités tels quels. Dans le vrai site, une IA rédigerait une réponse à partir de ces seuls passages, en gardant les renvois.</p>`})}
+  if(!top.length)return '<p class="note">Les notes parues ne semblent pas traiter cette question.</p>';
+  return `<p><strong>Ce que dit la note :</strong></p><ul class="ans">${top.map((p,i)=>`<li>${esc(p.lead)} <a ${go(p.id)}>[${i+1}] ${esc(secLabel(p))}</a></li>`).join('')}</ul><p class="note">Démonstration : les passages sont retrouvés par mots-clés et cités tels quels. Dans le vrai site, une IA rédigerait une réponse à partir de ces seuls passages, en gardant les renvois.</p>`})}
 
 const archives=()=>{const l=R.filter(r=>r.pub).flatMap(r=>r.v.map((v,i)=>({r,v,cur:i===0})));
   return `<section class="band"><div class="in"><h1>Archives</h1><p class="lede">Toutes les versions publiées, de la plus récente à la plus ancienne. Chaque version garde son adresse et son fichier, pour pouvoir être citée.</p>
-  <div class="scroll" style="margin-top:24px"><table class="stack"><thead><tr><th>Rapport</th><th>Version</th><th>Publiée</th><th>Changements</th><th>Fichier</th></tr></thead><tbody>${l.length?'':'<tr><td colspan="5">Aucune version publiée pour l\'instant.</td></tr>'}${l.map(x=>`<tr style="--c:${col(x.r)}"><td><span class="sw"></span><a href="#${x.r.id}">${esc(x.r.full)}</a></td><td class="n">${x.v.n}${x.cur?' <span class="tag cur">actuelle</span>':''}</td><td class="n">${fd(x.v.d)}</td><td>${x.v.ch.map(c=>esc(c[1])).join(' ; ')}</td><td class="n"><a href="#archives" data-dl>PDF</a></td></tr>`).join('')}</tbody></table></div>
-  <p class="note">${R.filter(r=>!r.pub).length} rapports sont en préparation. Quand il y aura plusieurs versions, cette page proposera des filtres par thème et par année.</p></div></section>`};
+  <div class="scroll" style="margin-top:24px"><table class="stack"><thead><tr><th>Note</th><th>Version</th><th>Publiée</th><th>Changements</th><th>Fichier</th></tr></thead><tbody>${l.length?'':'<tr><td colspan="5">Aucune version publiée pour l\'instant.</td></tr>'}${l.map(x=>`<tr style="--c:${col(x.r)}"><td><span class="sw"></span><a href="#${x.r.id}">${esc(x.r.full)}</a></td><td class="n">${x.v.n}${x.cur?' <span class="tag cur">actuelle</span>':''}</td><td class="n">${fd(x.v.d)}</td><td>${x.v.ch.map(c=>esc(c[1])).join(' ; ')}</td><td class="n"><a href="#archives" data-dl>PDF</a></td></tr>`).join('')}</tbody></table></div>
+  <p class="note">${R.filter(r=>!r.pub).length} notes sont en préparation. Quand il y aura plusieurs versions, cette page proposera des filtres par thème et par année.</p></div></section>`};
 
-const about=()=>`<section class="band"><div class="in prose"><h1>À propos</h1><p class="lede">Politiques en revue publie une série de rapports sur les enjeux qui appellent l'action de l'État, en vue de l'élection présidentielle de 2027. Ils s'adressent à des lecteurs non spécialistes, curieux et exigeants.</p>
-<h2>Ce que cherchent ces rapports</h2><p>Donner des clés de compréhension à partir d'un état des lieux rigoureux, divers et non partisan. Les rapports ne recensent pas les analyses et les propositions pour elles-mêmes : ils expliquent les mécanismes, mesurent les ordres de grandeur et éclairent les choix.</p>
-<h2>Comment ils sont construits</h2><p>Chaque rapport suit le même protocole : repérer les sources, les lire, les analyser, construire le plan, le confronter aux sources, rédiger, puis vérifier. Quelques principes valent partout :</p>
+const about=()=>`<section class="band"><div class="in prose"><h1>À propos</h1><p class="lede">Politiques en revue publie une série de notes thématiques sur les enjeux qui appellent l'action de l'État, en vue de l'élection présidentielle de 2027. Elles s'adressent à des lecteurs non spécialistes, curieux et exigeants.</p>
+<h2>Ce que cherchent ces notes</h2><p>Donner des clés de compréhension à partir d'un état des lieux rigoureux, divers et non partisan. Les notes ne recensent pas les analyses et les propositions pour elles-mêmes : elles expliquent les mécanismes, mesurent les ordres de grandeur et éclairent les choix.</p>
+<h2>Comment elles sont construites</h2><p>Chaque note suit le même protocole : repérer les sources, les lire, les analyser, construire le plan, le confronter aux sources, rédiger, puis vérifier. Quelques principes valent partout :</p>
 <ul><li>le texte distingue ce qui est établi, ce qui est débattu et ce qui dépend d'hypothèses ;</li><li>aucun chiffre n'est repris sans avoir été lu à sa source primaire, citée en note avec sa page ;</li><li>les sources couvrent tout le spectre politique, sans faveur ni méfiance de principe ;</li><li>les options sont présentées de la même façon : ce qu'elles supposent, ce qu'elles coûtent et à qui, qui les défend, ce qu'en disent les évaluations.</li></ul>
-<h2>Comment les thèmes ont été choisis</h2><p>Les thèmes croisent les priorités des institutions publiques et internationales et celles exprimées par les Français dans les enquêtes d'opinion. Ils sont organisés en cinq étages, de la contrainte financière commune jusqu'à la capacité de décider, et un rapport de synthèse les met en perspective.</p>
-<h2>Des rapports mis à jour</h2><p>Chaque rapport indique la date d'arrêt de ses données. Il est actualisé quand de nouvelles données paraissent ou que la situation change. La nouvelle version remplace l'ancienne sur la page du rapport, et l'ancienne reste consultable dans les archives.</p>
-<h2>Citer un rapport</h2><p>Citez la version que vous avez lue, par exemple :</p><p class="cite">Politiques en revue, « Titre du rapport », version 1, mois et année de publication.</p></div></section>`;
+<h2>Comment les thèmes ont été choisis</h2><p>Les thèmes croisent les priorités des institutions publiques et internationales et celles exprimées par les Français dans les enquêtes d'opinion. Ils sont organisés en cinq étages, de la contrainte financière commune jusqu'à la capacité de décider, et une note de synthèse les met en perspective.</p>
+<h2>Des notes mises à jour</h2><p>Chaque note indique la date d'arrêt de ses données. Elle est actualisée quand de nouvelles données paraissent ou que la situation change. La nouvelle version remplace l'ancienne sur la page de la note, et l'ancienne reste consultable dans les archives.</p>
+<h2>Citer une note</h2><p>Citez la version que vous avez lue, par exemple :</p><p class="cite">Politiques en revue, « Titre de la note », version 1, mois et année de publication.</p></div></section>`;
 
 /* ---- routing and events ---- */
 let sq='',pend=null,last='';
@@ -485,12 +485,12 @@ function route(){
 }
 app.addEventListener('submit',e=>{e.preventDefault();const f=e.target;
   if(f.id==='sf'||f.id==='sf2'){sq=f.querySelector('input').value.trim();last='';if(location.hash==='#recherche')route();else location.hash='recherche';return}
-  if(f.id==='af'){const o=document.getElementById('ares');o.innerHTML='<p class="note">Recherche dans les rapports…</p>';ask(document.getElementById('aqq').value).then(h=>o.innerHTML=h);return}
+  if(f.id==='af'){const o=document.getElementById('ares');o.innerHTML='<p class="note">Recherche dans les notes…</p>';ask(document.getElementById('aqq').value).then(h=>o.innerHTML=h);return}
   if(f.hasAttribute('data-sub'))f.nextElementSibling.textContent='Démonstration : aucun e-mail n\'est enregistré ni envoyé.'});
 app.addEventListener('click',e=>{
   const g=e.target.closest('[data-go]');if(g){pend=g.dataset.go;if(g.getAttribute('href')===location.hash){e.preventDefault();route()}return}
   const t=e.target.closest('[data-et]');if(t){openEt=+t.dataset.et;document.getElementById('grid').innerHTML=grid();return}
-  const k=e.target.closest('[data-ask]');if(k){const o=document.getElementById('ares');document.getElementById('aqq').value=k.dataset.ask;o.innerHTML='<p class="note">Recherche dans les rapports…</p>';ask(k.dataset.ask).then(h=>o.innerHTML=h);return}
+  const k=e.target.closest('[data-ask]');if(k){const o=document.getElementById('ares');document.getElementById('aqq').value=k.dataset.ask;o.innerHTML='<p class="note">Recherche dans les notes…</p>';ask(k.dataset.ask).then(h=>o.innerHTML=h);return}
   if(e.target.closest('[data-dl]')){e.preventDefault();const f=RB('finances').v[0].pdf,a=document.createElement('a');a.href=f;a.download=f.split('/').pop();document.body.appendChild(a);a.click();a.remove();return}
   if(e.target.id==='shr'){const u=location.href;navigator.clipboard?.writeText(u).then(()=>e.target.textContent='Lien copié',()=>e.target.textContent='Copie impossible ici');return}
   if(e.target.id==='cpy'){navigator.clipboard?.writeText(document.getElementById('cit').textContent).then(()=>e.target.textContent='Référence copiée',()=>e.target.textContent='Copie impossible ici');return}
