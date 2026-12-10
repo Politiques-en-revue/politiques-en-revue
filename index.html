@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Politiques en revue</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0e1a1a">
 <meta name="description" content="Des notes qui font le point sur les grands sujets de la campagne de 2027 : ce que l'on sait, ce qui se discute, et les options sur la table.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400;1,6..72,500&family=Source+Sans+3:wght@300;400;600&family=Archivo:wght@400;600;800;900&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
@@ -509,11 +513,7 @@ const go=id=>`href="#finances-lire" data-go="${id}"`;
 function home(){
   return `<div class="title-page" id="tpage">${topo()}<div class="tp-veil"></div><div class="tp-grain"></div><p class="tp-kick">Notes thématiques · 2027</p><h1 class="tp-name"><span class="tp-dot" aria-hidden="true"></span>Politiques<em>en revue</em></h1><p class="tp-sub">Comprendre avant de choisir</p><div class="tp-cue" aria-hidden="true"><i></i></div></div><div class="title-space" id="tsp" aria-hidden="true"></div><div class="cover-page" id="cover"><div class="cv-top"><p class="cv-brand"><i></i>Politiques en revue</p><p class="cv-kick">Notes thématiques · Élection présidentielle de 2027</p></div><div class="cv-main"><div class="cv-text"><h2>Les grands sujets de 2027</h2><p class="cv-lede">Dette, retraites, école, climat, santé, logement… Une série de notes fait le point sur les sujets qui reviendront dans la campagne de 2027 : ce que l'on sait, ce qui se discute, et les options sur la table, sans prendre parti. Elles sont rangées en cinq étages, en commençant par les comptes publics, qui pèsent sur tout le reste.</p></div><div class="cv-qs" aria-hidden="true"><div class="cv-qcol">${[...QS,...QS].map(([k,q])=>`<p style="--c:${TH.a.col[k][0]}"><i></i>${esc(q)}</p>`).join('')}</div></div></div><div class="cv-cue" aria-hidden="true"><span>Les notes</span><i></i></div></div><div class="cover-space" aria-hidden="true"></div>
   <div class="grid" id="grid">${grid()}</div>
-  ${LIVE?`<section class="band qa"><div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:24px 48px;align-items:start">
-  <div><h2>Poser une question aux notes</h2><p>Posez une question en langage courant. La réponse s'appuie uniquement sur le texte des notes parues et renvoie aux passages utilisés.</p>
-  <div class="chips">${["Pourquoi la dette augmente-t-elle toute seule ?","Combien rapporteraient les niches fiscales ?","Que proposent les candidats pour réduire le déficit ?"].map(t=>`<button class="alt" data-ask="${esc(t)}">${esc(t)}</button>`).join('')}</div></div>
-  <div><form id="af" class="srch"><label for="aqq" style="position:absolute;left:-9999px">Votre question</label><input id="aqq" placeholder="Votre question…"><button>Demander</button></form><div id="ares" class="ares" aria-live="polite"></div></div>
-  </div></section>`:''}
+
   <section class="band"><div class="in" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px">
   <div><h2>Comment lire ces notes</h2><p>Chaque note s'ouvre sur une synthèse de quelques pages, puis monte progressivement en précision. Les titres énoncent la conclusion de chaque partie, chaque chiffre renvoie à sa source, et un glossaire définit les termes techniques.</p><p><a href="#a-propos">La méthode en détail</a></p></div>
   <div><h2>Être prévenu</h2><p>Pour recevoir un court message à la parution de chaque note ou nouvelle version, écrivez à <a href="mailto:politiques-en-revue@ik.me?subject=Pr%C3%A9venez-moi">politiques-en-revue@ik.me</a> avec pour objet « Prévenez-moi ». Votre adresse ne servira qu'à cela, et un mot suffit pour être retiré de la liste.</p></div>
@@ -624,7 +624,7 @@ function fillSearch(){if(!sq||!LIVE)return;loadDoc().then(()=>{const l=hits(sq),
 
 function ask(q){return loadDoc().then(()=>{const l=hits(q),seen=new Set(),top=[];for(const p of l){if(seen.has(p.h))continue;seen.add(p.h);top.push(p);if(top.length===3)break}
   if(!top.length)return '<p class="note">Les notes parues ne semblent pas traiter cette question.</p>';
-  return `<p><strong>Ce que dit la note :</strong></p><ul class="ans">${top.map((p,i)=>`<li>${esc(p.lead)} <a ${go(p.id)}>[${i+1}] ${esc(secLabel(p))}</a></li>`).join('')}</ul><p class="note">Démonstration : les passages sont retrouvés par mots-clés et cités tels quels. Dans le vrai site, une IA rédigerait une réponse à partir de ces seuls passages, en gardant les renvois.</p>`})}
+  return `<p><strong>Les passages qui en parlent :</strong></p><ul class="ans">${top.map((p,i)=>`<li>${esc(p.lead)} <a ${go(p.id)}>[${i+1}] ${esc(secLabel(p))}</a></li>`).join('')}</ul><p class="note">Passages retrouvés par mots-clés et cités tels quels. Cliquez sur un renvoi pour lire la suite dans la note.</p>`})}
 
 const archives=()=>{const l=R.filter(r=>r.pub).flatMap(r=>r.v.map((v,i)=>({r,v,cur:i===0})));
   return `<section class="band"><div class="in"><h1>Archives</h1><p class="lede">Toutes les versions publiées, de la plus récente à la plus ancienne. Chaque version garde son adresse et son fichier, pour pouvoir être citée.</p>
